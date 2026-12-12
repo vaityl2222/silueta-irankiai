@@ -1,0 +1,208 @@
+"""Surenka silueta.lt prekių dydžių diapazoną ir likutį kategorijų kortelėms.
+
+Paleidimas:
+  python rinkti_dydzius.py                -> visos prekės iš products.xml -> dydziai.json
+  python rinkti_dydzius.py URL URL ...    -> tik nurodytos prekės, rezultatas ekrane (bandymams)
+
+Taisyklės (Vaiva, 2026-12-12):
+  - Diapazonas TEORINIS: visi prekės dydžiai, nepaisant likučio.
+      * turimi dydžiai - iš prekės puslapio (select + schema.org InStock);
+      * išparduoti - iš /options/filter „out_of_stock_combinations“ (numeriai -> pavadinimai pagal filtrų žemėlapį);
+      * istorija.json saugo kada nors matytus dydžius, kad diapazonas nesusitrauktų.
+  - Liemenėlėms „70–90 · C–H“, kitiems pirmas–paskutinis („S–XXL“, „38–46“).
+  - Dydis turimas, jei yra bent viena jo spalva.
+  - Liko 1–2 dydžiai (kai prekė turi bent 3) -> l = ["75 E", "80 F"]  („Liko tik: …“)
+  - Liko < 1/3 dydžių (kai prekė turi bent 6)  -> l = "n"             („Liko nedaug dydžių“)
+"""
+import html as H
+import json
+import os
+import re
+import sys
+import time
+import urllib.parse
+import urllib.request
+
+AUKSTAS = os.path.dirname(os.path.abspath(__file__))
+UA = {'User-Agent': 'Mozilla/5.0 (silueta-dydziai)'}
+DYDZIO_ATTR = {'158', '152'}          # Liemenėlės dydis, Dydis
+PAUZE = 0.5
+CUPS = ['AA', 'A', 'B', 'C', 'D', 'DD', 'E', 'F', 'FF', 'G', 'GG', 'H', 'HH', 'I', 'J', 'JJ',
+        'K', 'KK', 'L', 'M', 'N', 'O', 'P']
+RAIDES = ['XXXS', '3XS', 'XXS', '2XS', 'XS', 'XSS', 'S', 'SM', 'M', 'ML', 'L', 'LXL', 'XL', 'XXL', '2XL',
+          'XXXL', '3XL', '4XL', '5XL', '6XL']
+BRA = re.compile(r'^(\d{2,3})\s*([A-Z]{1,2})(?:/([A-Z]{1,2}))?$')
+
+
+def uzklausa(url, data=None, kartai=4):
+    for i in range(kartai):
+        try:
+            hdr = dict(UA)
+            if data is not None:
+                hdr['X-Requested-With'] = 'XMLHttpRequest'
+                data = data if isinstance(data, bytes) else urllib.parse.urlencode(data, doseq=True).encode()
+            req = urllib.request.Request(url, data=data, headers=hdr)
+            with urllib.request.urlopen(req, timeout=30) as r:
+                return r.read().decode('utf-8', 'replace')
+        except Exception as e:
+            time.sleep(150 if '429' in str(e) else 5)
+    return None
+
+
+def zemelapis():
+    """value id -> (atributas, pavadinimas, eilės nr.) iš pirmo lygio kategorijų filtrų."""
+    kelias = os.path.join(AUKSTAS, 'zemelapis.json')
+    zem = json.load(open(kelias, encoding='utf-8')) if os.path.exists(kelias) else {}
+    menu = uzklausa('https://www.silueta.lt/menu.xml') or ''
+    for u in re.findall(r'<loc>(https://www\.silueta\.lt/[^/<]+)</loc>', menu):
+        h = uzklausa(u)
+        if not h:
+            continue
+        for i, m in enumerate(re.finditer(
+                r'name="attr\[(\d+)\]\[\]"\s*value="(\d+)".*?<label[^>]*>\s*([^<]*?)\s*</label>', h, re.S)):
+            zem[m.group(2)] = [m.group(1), H.unescape(m.group(3)), i]
+        time.sleep(PAUZE)
+    json.dump(zem, open(kelias, 'w', encoding='utf-8'), ensure_ascii=False)
+    return zem
+
+
+def analizuoti(h, zem):
+    m = re.search(r'product-(\d+)', h)
+    if not m:
+        return None
+    pid = m.group(1)
+    dyd = []                                   # (attr, value id, pavadinimas)
+    for sm in re.finditer(r'<select[^>]*id="option_name-(\d+)"[^>]*>(.*?)</select>', h, re.S):
+        if sm.group(1) not in DYDZIO_ATTR:
+            continue
+        for om in re.finditer(r'<option\s+value="(\d+)"[^>]*>([^<]*)', sm.group(2)):
+            dyd.append((sm.group(1), om.group(1), H.unescape(om.group(2)).strip()))
+    if not dyd:
+        return {'pid': pid}
+    vardai = {v: n for a, v, n in dyd}
+    # turimi: schema.org variantai su InStock
+    yra = set()
+    for blk in re.findall(r'<script type="application/ld\+json">(.*?)</script>', h, re.S):
+        try:
+            d = json.loads(blk)
+        except Exception:
+            continue
+        for it in (d.get('@graph', [d]) if isinstance(d, dict) else d):
+            if it.get('@type') != 'Product':
+                continue
+            o = it.get('offers') or {}
+            if str(o.get('availability', '')).endswith('InStock'):
+                for a, v in re.findall(r'select%5B(\d+)%5D=(\d+)', o.get('url', '')):
+                    if v in vardai:
+                        yra.add(vardai[v])
+    # išparduoti: out_of_stock_combinations
+    attr, v0 = dyd[0][0], dyd[0][1]
+    isp = set()
+    nezinomi = set()
+    r = uzklausa('https://www.silueta.lt/options/filter',
+                 {'good_id': pid, 'name_id': attr, 'index': 1, 'value_id[]': [v0]})
+    try:
+        for komb in json.loads(r).get('out_of_stock_combinations', []):
+            for vid in komb:
+                vid = str(vid)
+                if vid in vardai:
+                    continue
+                z = zem.get(vid)
+                if z and z[0] in DYDZIO_ATTR:
+                    isp.add(z[1])
+                elif not z:
+                    nezinomi.add(vid)
+    except Exception:
+        pass
+    visi = list(dict.fromkeys([n for a, v, n in dyd] + sorted(isp)))
+    turimi = [n for n in visi if n in yra]
+    return {'pid': pid, 'visi': visi, 'turimi': turimi, 'nezinomi': sorted(nezinomi)}
+
+
+def rikiuoti(visi, zem_tvarka):
+    def raktas(n):
+        b = BRA.match(n)
+        if b and b.group(2) in CUPS:
+            return (0, int(b.group(1)), CUPS.index(b.group(2)), n)
+        pirm = re.split(r'[ /(,-]', n.strip().upper())[0]
+        if pirm in RAIDES:
+            return (1, RAIDES.index(pirm), 0, n)
+        sk = re.match(r'^(\d+(?:[.,]\d+)?)', n)
+        if sk:
+            return (2, float(sk.group(1).replace(',', '.')), 0, n)
+        return (3, zem_tvarka.get(n, 9999), 0, n)
+    return sorted(visi, key=raktas)
+
+
+def diapazonas(visi):
+    if len(visi) == 1:
+        return visi[0]
+    bra = [BRA.match(n) for n in visi]
+    if all(bra) and all(c in CUPS for m in bra for c in (m.group(2), m.group(3)) if c):
+        juostos = sorted({int(m.group(1)) for m in bra})
+        kaus = sorted({c for m in bra for c in (m.group(2), m.group(3)) if c}, key=CUPS.index)
+        j = str(juostos[0]) if len(juostos) == 1 else f'{juostos[0]}–{juostos[-1]}'
+        k = kaus[0] if len(kaus) == 1 else f'{kaus[0]}–{kaus[-1]}'
+        return f'{j} · {k}'
+    return f'{visi[0]}–{visi[-1]}'
+
+
+def likutis(visi, turimi):
+    n, t = len(visi), len(turimi)
+    if t == 0 or t == n:
+        return None
+    if n >= 3 and t <= 2:
+        return turimi
+    if n >= 6 and t < n / 3:
+        return 'n'
+    return None
+
+
+def main():
+    zem = zemelapis()
+    zem_tvarka = {v[1]: v[2] for v in zem.values()}
+    ist_kelias = os.path.join(AUKSTAS, 'istorija.json')
+    istorija = json.load(open(ist_kelias, encoding='utf-8')) if os.path.exists(ist_kelias) else {}
+    bandymas = len(sys.argv) > 1
+    if bandymas:
+        urls = sys.argv[1:]
+    else:
+        xml = uzklausa('https://www.silueta.lt/products.xml?locale=LT&offset=0&limit=5000') or ''
+        urls = re.findall(r'<loc>([^<]+)</loc>', xml)
+    rez, klaidos, nezinomi = {}, 0, set()
+    pradzia = time.time()
+    for nr, u in enumerate(urls, 1):
+        if not bandymas and nr % 100 == 0:
+            print(f'{nr}/{len(urls)} per {int(time.time() - pradzia) // 60} min.', flush=True)
+        h = uzklausa(u)
+        a = analizuoti(h, zem) if h else None
+        time.sleep(PAUZE)
+        if a is None:
+            klaidos += 1
+            continue
+        if not a.get('visi'):
+            continue
+        nezinomi |= set(a['nezinomi'])
+        visi = rikiuoti(list(dict.fromkeys(istorija.get(a['pid'], []) + a['visi'])), zem_tvarka)
+        istorija[a['pid']] = visi
+        turimi = [n for n in visi if n in set(a['turimi'])]
+        irasas = {'d': diapazonas(visi)}
+        l = likutis(visi, turimi)
+        if l:
+            irasas['l'] = l
+        rez[a['pid']] = irasas
+        if bandymas:
+            print(f"{a['pid']:>6} {u.rsplit('/', 1)[-1][:48]:48} | {irasas['d']:14} | "
+                  f"{('Liko tik: ' + ', '.join(l)) if isinstance(l, list) else ('Liko nedaug dydžių' if l else '')}"
+                  f" | dydžių {len(visi)}, turimi {len(turimi)}")
+    if bandymas:
+        json.dump(rez, open('dydziai-bandymas.json', 'w', encoding='utf-8'), ensure_ascii=False)
+    else:
+        json.dump(rez, open(os.path.join(AUKSTAS, 'dydziai.json'), 'w', encoding='utf-8'),
+                  ensure_ascii=False, separators=(',', ':'))
+        json.dump(istorija, open(ist_kelias, 'w', encoding='utf-8'), ensure_ascii=False)
+    print(f'prekių: {len(urls)}, su dydžiais: {len(rez)}, klaidų: {klaidos}, nežinomų reikšmių: {len(nezinomi)}')
+
+
+if __name__ == '__main__':
+    main()

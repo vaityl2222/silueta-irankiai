@@ -151,7 +151,7 @@ def likutis(visi, turimi):
     n, t = len(visi), len(turimi)
     if t == 0 or t == n:
         return None
-    if n >= 3 and t <= 2:
+    if t <= 2:                      # liko 1-2 dydžiai, o kitų nėra: visada parodyti, kurie
         return turimi
     if n >= 6 and t < n / 3:
         return 'n'

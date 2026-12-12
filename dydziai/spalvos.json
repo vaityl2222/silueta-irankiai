@@ -79,6 +79,11 @@
 "k": "foto",
 "n": "Plum glitter 5040"
 },
+"1065": {
+"c": "#f3eee2",
+"k": "vardas",
+"n": "Balta (ecru)"
+},
 "1080": {
 "c": "#301f2b",
 "k": "foto",
@@ -179,10 +184,123 @@
 "k": "foto",
 "n": "Macadamia"
 },
+"1162": {
+"c": "#ebd1cb",
+"k": "foto",
+"n": "Vintage Rose"
+},
+"126": {
+"a": "153",
+"c": "#968269",
+"k": "foto",
+"n": "Sabbia (labai šviesi kūno)"
+},
+"127": {
+"a": "153",
+"c": "#6e5343",
+"k": "foto",
+"n": "Visone (tamsi kūno)"
+},
+"128": {
+"a": "153",
+"c": "#563c2c",
+"k": "foto",
+"n": "Bronze (bronzos)"
+},
+"129": {
+"a": "153",
+"c": "#885431",
+"k": "foto",
+"n": "Paprika"
+},
+"130": {
+"a": "153",
+"c": "#8e6b4c",
+"k": "foto",
+"n": "Camel (šiltai šviesi kūno)"
+},
+"131": {
+"a": "153",
+"c": "#efe0c8",
+"k": "vardas",
+"n": "Šampano"
+},
+"132": {
+"a": "153",
+"c": "#c3b3a0",
+"k": "foto",
+"n": "Avorio (kreminė balta)"
+},
+"133": {
+"a": "153",
+"c": "#a9896b",
+"k": "foto",
+"n": "Miele (kūno)"
+},
+"134": {
+"a": "153",
+"c": "#492a32",
+"k": "foto",
+"n": "Melanzana (baklažano)"
+},
+"135": {
+"a": "153",
+"c": "#501317",
+"k": "foto",
+"n": "Rubino (tamsiai raudona)"
+},
+"136": {
+"a": "153",
+"c": "#6b3f8f",
+"k": "vardas",
+"n": "Mosto (violetinė)"
+},
+"137": {
+"a": "153",
+"c": "#411019",
+"k": "foto",
+"n": "Granata"
+},
+"138": {
+"a": "153",
+"c": "#354e41",
+"k": "foto",
+"n": "Forest (tamsiai žalia)"
+},
+"140": {
+"a": "153",
+"c": "#1f2a44",
+"k": "vardas",
+"n": "Blu navy (tamsiai mėlyna)"
+},
 "144": {
 "c": "#c8102e",
 "k": "vardas",
 "n": "Raudona"
+},
+"145": {
+"a": "153",
+"c": "#266466",
+"k": "foto",
+"n": "Pavone (elektrinė žalia)"
+},
+"146": {
+"a": "153",
+"c": "#3d466c",
+"k": "foto",
+"n": "Blu china (ryški mėlyna)"
+},
+"18": {
+"a": "153",
+"c": "#4a4a4a",
+"k": "vardas",
+"n": "Fumo (tamsiai pilka)"
+},
+"19": {
+"a": "153",
+"c": "#4b3020",
+"k": "vardas",
+"n": "Moka (tamsiai ruda)"
 },
 "21": {
 "c": "#1c1c1c",
@@ -214,6 +332,18 @@
 "k": "spejimas",
 "n": "Šviesiai rausva (light pink)"
 },
+"242": {
+"a": "153",
+"c": "#4a4a4a",
+"k": "vardas",
+"n": "Antracite (tamsiai pilka)"
+},
+"248": {
+"a": "153",
+"c": "#ad9a84",
+"k": "foto",
+"n": "Natur (kūno)"
+},
 "25": {
 "c": "#1f2a44",
 "k": "vardas",
@@ -234,15 +364,57 @@
 "k": "foto",
 "n": "Kūno"
 },
+"262": {
+"a": "153",
+"c": "#917152",
+"k": "foto",
+"n": "Noisette (kūno)"
+},
+"265": {
+"a": "153",
+"c": "#544542",
+"k": "foto",
+"n": "Stone (cemento pilka)"
+},
+"266": {
+"a": "153",
+"c": "#9a9a9a",
+"k": "vardas",
+"n": "Londra (pilka)"
+},
 "267": {
 "c": "#baa082",
 "k": "foto",
 "n": "Noisette (kūno)"
 },
+"268": {
+"a": "153",
+"c": "#6d1a2b",
+"k": "vardas",
+"n": "Bordeaux (bordo)"
+},
 "27": {
 "c": "#f0d7c1",
 "k": "foto",
 "n": "Kapučino"
+},
+"270": {
+"a": "153",
+"c": "#9a9a9a",
+"k": "vardas",
+"n": "Grafite (pilka)"
+},
+"278": {
+"a": "153",
+"c": "#e8a3b8",
+"k": "vardas",
+"n": "Rosso (rožinė)"
+},
+"290": {
+"a": "153",
+"c": "#44403d",
+"k": "foto",
+"n": "Granito"
 },
 "332": {
 "c": "#7a5236",
@@ -264,6 +436,11 @@
 "k": "foto",
 "n": "Berry (kakavinė)"
 },
+"376": {
+"c": "#120f10",
+"k": "foto",
+"n": "Silver crystal (juoda su sidabriniu raštu)"
+},
 "380": {
 "c": "#eee0cd",
 "k": "foto",
@@ -273,6 +450,18 @@
 "c": "#eeeeee",
 "k": "vardas",
 "n": "Permatoma"
+},
+"415": {
+"a": "153",
+"c": "#82674b",
+"k": "foto",
+"n": "Kūno"
+},
+"417": {
+"c": "#3e3832",
+"i": "https://www.silueta.lt/images/uploader/40/468x468.g/405850922706-1.jpg",
+"k": "foto",
+"n": "Python"
 },
 "426": {
 "c": "#7d7553",
@@ -284,6 +473,12 @@
 "k": "foto",
 "n": "Taupe"
 },
+"432": {
+"c": "#bc8c7a",
+"i": "https://www.silueta.lt/images/uploader/87/468x468.g/871987425766-1.jpg",
+"k": "foto",
+"n": "Juoda su baltais taškeliais"
+},
 "447": {
 "c": "#97274d",
 "k": "foto",
@@ -294,10 +489,20 @@
 "k": "foto",
 "n": "Nete (kūno rausva)"
 },
+"461": {
+"c": "#4a4448",
+"k": "foto",
+"n": "Pilka (winter grey)"
+},
 "462": {
 "c": "#e9d3c2",
 "k": "foto",
 "n": "Kūno (caffe latte)"
+},
+"468": {
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda/Mėtinė (black/pool blue)"
 },
 "477": {
 "c": "#6b3f8f",
@@ -308,6 +513,11 @@
 "c": "#d9939b",
 "k": "spejimas",
 "n": "Rose sauvage"
+},
+"482": {
+"c": "#403232",
+"k": "foto",
+"n": "Juoda/Smėlio"
 },
 "483": {
 "c": "#111519",
@@ -344,6 +554,30 @@
 "k": "vardas",
 "n": "Šviesiai pilka"
 },
+"533": {
+"a": "153",
+"c": "#e8a3b8",
+"k": "vardas",
+"n": "Fucsia (rožinė)"
+},
+"543": {
+"a": "153",
+"c": "#2e6b3f",
+"k": "vardas",
+"n": "Verde Fluo (žalia)"
+},
+"547": {
+"a": "153",
+"c": "#c8102e",
+"k": "vardas",
+"n": "Rosso (raudona)"
+},
+"548": {
+"a": "153",
+"c": "#2f5da8",
+"k": "vardas",
+"n": "Blu tonic (mėlyna)"
+},
 "549": {
 "c": "#e9c6c1",
 "k": "spejimas",
@@ -364,15 +598,37 @@
 "k": "foto",
 "n": "Tamsi raudona (claret red)"
 },
+"590": {
+"a": "153",
+"c": "#9a9a9a",
+"k": "vardas",
+"n": "Grigio (pilka)"
+},
+"6": {
+"a": "153",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Nero (juoda)"
+},
 "601": {
 "c": "#f4eedd",
 "k": "vardas",
 "n": "Pieno"
 },
+"602": {
+"c": "#68363b",
+"k": "foto",
+"n": "Tamsaus vyno (dark wine)"
+},
 "608": {
 "c": "#d8ab90",
 "k": "foto",
 "n": "Kūno (gold)"
+},
+"653": {
+"c": "#c27e29",
+"k": "foto",
+"n": "Garstyčių geltona"
 },
 "659": {
 "c": "#ef7d22",
@@ -421,6 +677,12 @@
 "c": "#42424d",
 "k": "foto",
 "n": "Tamsiai mėlyna/Sidabrinė"
+},
+"7": {
+"a": "153",
+"c": "#85684b",
+"k": "foto",
+"n": "Glace (kūno)"
 },
 "708": {
 "c": "#434a5d",
@@ -539,6 +801,12 @@
 "k": "foto",
 "n": "Kūno tamsi"
 },
+"8": {
+"a": "153",
+"c": "#1f2a44",
+"k": "vardas",
+"n": "Blu Scuro (tamsiai mėlyna)"
+},
 "804": {
 "c": "#951b45",
 "k": "foto",
@@ -579,6 +847,12 @@
 "k": "foto",
 "n": "Deep taupe (šviesi ruda)"
 },
+"839": {
+"a": "153",
+"c": "#f3eee2",
+"k": "vardas",
+"n": "Ecru"
+},
 "888": {
 "c": "#d6c1ba",
 "k": "foto",
@@ -598,6 +872,12 @@
 "c": "#32413a",
 "k": "foto",
 "n": "Empire Green"
+},
+"9": {
+"a": "153",
+"c": "#ffffff",
+"k": "vardas",
+"n": "Bianco (balta)"
 },
 "902": {
 "c": "#c9b4ab",
@@ -634,6 +914,11 @@
 "k": "foto",
 "n": "Tamsiai mėlyna (Ultramarine)"
 },
+"983": {
+"c": "#0c0d29",
+"k": "foto",
+"n": "Tamsiai mėlyna (sapphire)"
+},
 "984": {
 "c": "#ddbaa3",
 "k": "foto",
@@ -663,5 +948,3214 @@
 "c": "#1f2a44",
 "k": "vardas",
 "n": "Navy 1657"
+},
+"p11485": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p12968": {
+"a": "x",
+"c": "#ecceb3",
+"k": "foto",
+"n": "Bronzed taupe (kakavinė)"
+},
+"p12969": {
+"a": "x",
+"c": "#896b5a",
+"k": "foto",
+"n": "Bronzed taupe (kakavinė)"
+},
+"p13024": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p14249": {
+"a": "x",
+"c": "#dcccc4",
+"k": "foto",
+"n": "Kūno su baltais nėriniais"
+},
+"p14386": {
+"a": "x",
+"c": "#1f2a44",
+"k": "vardas",
+"n": "Tamsiai mėlyna"
+},
+"p14395": {
+"a": "x",
+"c": "#25221f",
+"k": "foto",
+"n": "Powder gold"
+},
+"p14679": {
+"a": "x",
+"c": "#d0a488",
+"k": "foto",
+"n": "Kūno"
+},
+"p14680": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p14697": {
+"a": "x",
+"c": "#661e23",
+"k": "foto",
+"n": "Grenat"
+},
+"p14745": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p16007": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p16042": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p16055": {
+"a": "x",
+"c": "#ffffff",
+"k": "vardas",
+"n": "Balta"
+},
+"p16061": {
+"a": "x",
+"c": "#1f2a44",
+"k": "vardas",
+"n": "Tamsiai mėlyna"
+},
+"p16062": {
+"a": "x",
+"c": "#1f2a44",
+"k": "vardas",
+"n": "Tamsiai mėlyna"
+},
+"p16063": {
+"a": "x",
+"c": "#1f2a44",
+"k": "vardas",
+"n": "Tamsiai mėlyna"
+},
+"p16064": {
+"a": "x",
+"c": "#1f2a44",
+"k": "vardas",
+"n": "Tamsiai mėlyna"
+},
+"p16065": {
+"a": "x",
+"c": "#1f2a44",
+"k": "vardas",
+"n": "Tamsiai mėlyna"
+},
+"p16820": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p17383": {
+"a": "x",
+"c": "#dcab8b",
+"k": "foto",
+"n": "Juoda/Smėlio"
+},
+"p17390": {
+"a": "x",
+"c": "#553336",
+"k": "foto",
+"n": "Tamsaus vyno (dark wine)"
+},
+"p17882": {
+"a": "x",
+"c": "#2f5da8",
+"k": "vardas",
+"n": "Mėlyna"
+},
+"p17883": {
+"a": "x",
+"c": "#2f5da8",
+"k": "vardas",
+"n": "Mėlyna"
+},
+"p18560": {
+"a": "x",
+"c": "#dce7ef",
+"k": "foto",
+"n": "Melsva"
+},
+"p19308": {
+"a": "x",
+"c": "#4a4a4a",
+"k": "vardas",
+"n": "Deep grey (tamsiai pilka)"
+},
+"p19431": {
+"a": "x",
+"c": "#5f322e",
+"k": "foto",
+"n": "Tamsaus vyno (dark wine)"
+},
+"p19448": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p19451": {
+"a": "x",
+"c": "#4a4a4a",
+"k": "vardas",
+"n": "Tamsiai pilka"
+},
+"p19513": {
+"a": "x",
+"c": "#9b3840",
+"k": "foto",
+"n": "Garnet red"
+},
+"p19516": {
+"a": "x",
+"c": "#c54351",
+"k": "foto",
+"n": "Garnet red"
+},
+"p19538": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p19543": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p19548": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p19585": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p19586": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p19594": {
+"a": "x",
+"c": "#045d73",
+"k": "foto",
+"n": "Turkio"
+},
+"p19597": {
+"a": "x",
+"c": "#04586f",
+"k": "foto",
+"n": "Turkio"
+},
+"p19599": {
+"a": "x",
+"c": "#b37c5f",
+"i": "https://www.silueta.lt/images/uploader/fe/femilet-maui-bikini-tipo-maudymosi-kostiumelio-kelnaites-1.jpg",
+"k": "foto",
+"n": "Juoda raštuota"
+},
+"p19626": {
+"a": "x",
+"c": "#432943",
+"k": "foto",
+"n": "Prune"
+},
+"p19631": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p19633": {
+"a": "x",
+"c": "#442b46",
+"k": "foto",
+"n": "Prune"
+},
+"p19634": {
+"a": "x",
+"c": "#553349",
+"k": "foto",
+"n": "Prune"
+},
+"p19635": {
+"a": "x",
+"c": "#472c4a",
+"k": "foto",
+"n": "Prune"
+},
+"p19645": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p19661": {
+"a": "x",
+"c": "#04a29f",
+"k": "foto",
+"n": "Turkio"
+},
+"p19662": {
+"a": "x",
+"c": "#09c3c6",
+"k": "foto",
+"n": "Turkio"
+},
+"p19664": {
+"a": "x",
+"c": "#0aadb1",
+"k": "foto",
+"n": "Turkio"
+},
+"p19666": {
+"a": "x",
+"c": "#2f5da8",
+"k": "vardas",
+"n": "Mėlyna"
+},
+"p19668": {
+"a": "x",
+"c": "#2f5da8",
+"k": "vardas",
+"n": "Mėlyna"
+},
+"p19680": {
+"a": "x",
+"c": "#2f5da8",
+"k": "vardas",
+"n": "Mėlyna"
+},
+"p19692": {
+"a": "x",
+"c": "#7d7553",
+"k": "vardas",
+"n": "Khaki"
+},
+"p19694": {
+"a": "x",
+"c": "#7d7553",
+"k": "vardas",
+"n": "Khaki"
+},
+"p19696": {
+"a": "x",
+"c": "#018f9f",
+"k": "foto",
+"n": "Turkio"
+},
+"p19697": {
+"a": "x",
+"c": "#7d7553",
+"k": "vardas",
+"n": "Khaki"
+},
+"p19715": {
+"a": "x",
+"c": "#9a9a9a",
+"k": "vardas",
+"n": "Pilka"
+},
+"p19737": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p19768": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p19782": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p19783": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p19796": {
+"a": "x",
+"c": "#9a9a9a",
+"k": "vardas",
+"n": "Pilka"
+},
+"p19797": {
+"a": "x",
+"c": "#9a9a9a",
+"k": "vardas",
+"n": "Pilka"
+},
+"p19802": {
+"a": "x",
+"c": "#c8a187",
+"k": "foto",
+"n": "Kūno tamsi"
+},
+"p19807": {
+"a": "x",
+"c": "#1f2a44",
+"k": "vardas",
+"n": "Tamsiai mėlyna"
+},
+"p19815": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p19817": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p19819": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p19820": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p19849": {
+"a": "x",
+"c": "#813b64",
+"k": "foto",
+"n": "Berry"
+},
+"p19850": {
+"a": "x",
+"c": "#722850",
+"k": "foto",
+"n": "Berry"
+},
+"p19852": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p19953": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p19955": {
+"a": "x",
+"c": "#7d7553",
+"k": "vardas",
+"n": "Khaki"
+},
+"p19967": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p19983": {
+"a": "x",
+"c": "#e8a3b8",
+"k": "vardas",
+"n": "Rožinė"
+},
+"p19989": {
+"a": "x",
+"c": "#2e6b3f",
+"k": "vardas",
+"n": "Smaragdinė (žalia)"
+},
+"p19990": {
+"a": "x",
+"c": "#e8a3b8",
+"k": "vardas",
+"n": "Rožinė"
+},
+"p19992": {
+"a": "x",
+"c": "#e8a3b8",
+"k": "vardas",
+"n": "Rožinė"
+},
+"p19996": {
+"a": "x",
+"c": "#2e6b3f",
+"k": "vardas",
+"n": "Smaragdinė (žalia)"
+},
+"p20019": {
+"a": "x",
+"c": "#c8102e",
+"k": "vardas",
+"n": "Raudona"
+},
+"p20020": {
+"a": "x",
+"c": "#c8102e",
+"k": "vardas",
+"n": "Raudona"
+},
+"p20022": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p20025": {
+"a": "x",
+"c": "#7d7553",
+"k": "vardas",
+"n": "Khaki"
+},
+"p20026": {
+"a": "x",
+"c": "#7d7553",
+"k": "vardas",
+"n": "Khaki"
+},
+"p20027": {
+"a": "x",
+"c": "#7d7553",
+"k": "vardas",
+"n": "Khaki"
+},
+"p20029": {
+"a": "x",
+"c": "#2f5da8",
+"k": "vardas",
+"n": "Mėlyna"
+},
+"p20030": {
+"a": "x",
+"c": [
+"#1c1c1c",
+"#2e6b3f"
+],
+"k": "vardas",
+"n": "Juoda/Žalia"
+},
+"p20032": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p20033": {
+"a": "x",
+"c": "#1f2a44",
+"k": "vardas",
+"n": "Tamsiai mėlyna"
+},
+"p20038": {
+"a": "x",
+"c": "#e8a3b8",
+"k": "vardas",
+"n": "Rožinė"
+},
+"p20040": {
+"a": "x",
+"c": "#e8a3b8",
+"k": "vardas",
+"n": "Rožinė"
+},
+"p20041": {
+"a": "x",
+"c": "#2e6b3f",
+"k": "vardas",
+"n": "Žalia"
+},
+"p20042": {
+"a": "x",
+"c": "#2e6b3f",
+"k": "vardas",
+"n": "Žalia"
+},
+"p20048": {
+"a": "x",
+"c": "#06a59e",
+"k": "foto",
+"n": "Turkio"
+},
+"p20049": {
+"a": "x",
+"c": "#067f76",
+"k": "foto",
+"n": "Turkio"
+},
+"p20052": {
+"a": "x",
+"c": [
+"#1c1c1c",
+"#ffffff"
+],
+"k": "vardas",
+"n": "Juoda / balta"
+},
+"p20057": {
+"a": "x",
+"c": "#1f2a44",
+"k": "vardas",
+"n": "Tamsiai mėlyna"
+},
+"p20058": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p20102": {
+"a": "x",
+"c": "#2e6b3f",
+"k": "vardas",
+"n": "Žalia"
+},
+"p20103": {
+"a": "x",
+"c": "#2e6b3f",
+"k": "vardas",
+"n": "Žalia"
+},
+"p20119": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p20127": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p20129": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p20130": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p20135": {
+"a": "x",
+"c": "#c8102e",
+"k": "vardas",
+"n": "Gala (raudona)"
+},
+"p20136": {
+"a": "x",
+"c": "#c8102e",
+"k": "vardas",
+"n": "Gala (raudona)"
+},
+"p20137": {
+"a": "x",
+"c": "#c8102e",
+"k": "vardas",
+"n": "Gala (raudona)"
+},
+"p20138": {
+"a": "x",
+"c": "#c8102e",
+"k": "vardas",
+"n": "Gala (raudona)"
+},
+"p20165": {
+"a": "x",
+"c": "#483342",
+"k": "foto",
+"n": "Aubergine (baklažano)"
+},
+"p20166": {
+"a": "x",
+"c": "#7d7553",
+"k": "vardas",
+"n": "Khaki"
+},
+"p20173": {
+"a": "x",
+"c": "#6b3f8f",
+"k": "vardas",
+"n": "Violetinė"
+},
+"p20174": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p20175": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p20183": {
+"a": "x",
+"c": "#904c31",
+"k": "foto",
+"n": "Pigeon Grey"
+},
+"p20186": {
+"a": "x",
+"c": "#86635b",
+"k": "foto",
+"n": "Pigeon Grey"
+},
+"p20189": {
+"a": "x",
+"c": "#7b7c7f",
+"i": "https://www.silueta.lt/images/uploader/me/mey-cyra-marskineliai-ilgomis-rankovemis-4.jpg",
+"k": "foto",
+"n": "Dryžuota"
+},
+"p20243": {
+"a": "x",
+"c": "#9a9a9a",
+"k": "vardas",
+"n": "Pilka"
+},
+"p20244": {
+"a": "x",
+"c": "#9a9a9a",
+"k": "vardas",
+"n": "Pilka"
+},
+"p20245": {
+"a": "x",
+"c": "#c29e90",
+"k": "foto",
+"n": "Kūno"
+},
+"p20270": {
+"a": "x",
+"c": "#c8102e",
+"k": "vardas",
+"n": "Raudona"
+},
+"p20271": {
+"a": "x",
+"c": "#c8102e",
+"k": "vardas",
+"n": "Raudona"
+},
+"p20274": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p20276": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p20283": {
+"a": "x",
+"c": "#9a9a9a",
+"k": "vardas",
+"n": "Pilka"
+},
+"p20284": {
+"a": "x",
+"c": "#9a9a9a",
+"k": "vardas",
+"n": "Pilka"
+},
+"p20285": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p20286": {
+"a": "x",
+"c": "#9a9a9a",
+"k": "vardas",
+"n": "Pilka"
+},
+"p20287": {
+"a": "x",
+"c": "#9a9a9a",
+"k": "vardas",
+"n": "Pilka"
+},
+"p20307": {
+"a": "x",
+"c": "#bf9c90",
+"k": "foto",
+"n": "Kūno tamsi"
+},
+"p20308": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p20309": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p20310": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p20311": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p20312": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p20313": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p20314": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p20336": {
+"a": "x",
+"c": "#b74e82",
+"k": "foto",
+"n": "Orchidee"
+},
+"p20338": {
+"a": "x",
+"c": [
+"#1c1c1c",
+"#ffffff"
+],
+"k": "vardas",
+"n": "Juoda / balta"
+},
+"p20339": {
+"a": "x",
+"c": "#f4eedd",
+"k": "vardas",
+"n": "Pieno"
+},
+"p20340": {
+"a": "x",
+"c": "#f4eedd",
+"k": "vardas",
+"n": "Pieno"
+},
+"p20341": {
+"a": "x",
+"c": "#f4eedd",
+"k": "vardas",
+"n": "Pieno"
+},
+"p20365": {
+"a": "x",
+"c": [
+"#1c1c1c",
+"#ffffff"
+],
+"k": "vardas",
+"n": "Juoda / balta"
+},
+"p20366": {
+"a": "x",
+"c": "#1f2a44",
+"k": "vardas",
+"n": "Tamsiai mėlyna"
+},
+"p20369": {
+"a": "x",
+"c": [
+"#1c1c1c",
+"#ffffff"
+],
+"k": "vardas",
+"n": "Juoda / balta"
+},
+"p20373": {
+"a": "x",
+"c": "#e8a3b8",
+"k": "vardas",
+"n": "Rožinė"
+},
+"p20381": {
+"a": "x",
+"c": "#2e6b3f",
+"k": "vardas",
+"n": "Žalia"
+},
+"p20382": {
+"a": "x",
+"c": "#2e6b3f",
+"k": "vardas",
+"n": "Žalia"
+},
+"p20383": {
+"a": "x",
+"c": "#2e6b3f",
+"k": "vardas",
+"n": "Žalia"
+},
+"p20390": {
+"a": "x",
+"c": "#e8a3b8",
+"k": "vardas",
+"n": "Rožinė"
+},
+"p20391": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p20392": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p20395": {
+"a": "x",
+"c": "#c8102e",
+"k": "vardas",
+"n": "Raudona"
+},
+"p20397": {
+"a": "x",
+"c": "#c8102e",
+"k": "vardas",
+"n": "Raudona"
+},
+"p20399": {
+"a": "x",
+"c": "#75594b",
+"i": "https://www.silueta.lt/images/uploader/ch/chantelle-soft-stretch-marskineliai-siauromis-petneselemis-leopard-1-1.jpg",
+"k": "foto",
+"n": "Leo print"
+},
+"p20402": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p20405": {
+"a": "x",
+"c": "#2f5da8",
+"k": "vardas",
+"n": "Mėlyna"
+},
+"p20406": {
+"a": "x",
+"c": "#2f5da8",
+"k": "vardas",
+"n": "Mėlyna"
+},
+"p20408": {
+"a": "x",
+"c": "#2f5da8",
+"k": "vardas",
+"n": "Mėlyna"
+},
+"p20410": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p20416": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p20420": {
+"a": "x",
+"c": "#c8102e",
+"k": "vardas",
+"n": "Raudona"
+},
+"p20421": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p20422": {
+"a": "x",
+"c": "#c8102e",
+"k": "vardas",
+"n": "Raudona"
+},
+"p20424": {
+"a": "x",
+"c": "#c8102e",
+"k": "vardas",
+"n": "Raudona"
+},
+"p20428": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p20433": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p20434": {
+"a": "x",
+"c": "#6b3f8f",
+"k": "vardas",
+"n": "Violetinė"
+},
+"p20437": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p20438": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p20439": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p20440": {
+"a": "x",
+"c": "#2b6d96",
+"k": "foto",
+"n": "Melsva"
+},
+"p20441": {
+"a": "x",
+"c": "#4382aa",
+"k": "foto",
+"n": "Melsva"
+},
+"p20443": {
+"a": "x",
+"c": "#64a5ce",
+"k": "foto",
+"n": "Melsva"
+},
+"p20493": {
+"a": "x",
+"c": "#029b98",
+"k": "foto",
+"n": "Turkio"
+},
+"p20494": {
+"a": "x",
+"c": "#0e786f",
+"k": "foto",
+"n": "Turkio"
+},
+"p20496": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p20503": {
+"a": "x",
+"c": "#1f2a44",
+"k": "vardas",
+"n": "Tamsiai mėlyna"
+},
+"p20508": {
+"a": "x",
+"c": "#76452f",
+"k": "foto",
+"n": "Žydra"
+},
+"p20509": {
+"a": "x",
+"c": "#87572c",
+"k": "foto",
+"n": "Žydra"
+},
+"p20519": {
+"a": "x",
+"c": "#dd9e79",
+"i": "https://www.silueta.lt/images/uploader/an/anita-chiara-maudymosi-kostiumelio-kelnaites-3-1.jpg",
+"k": "foto",
+"n": "Juoda su baltais taškeliais"
+},
+"p20520": {
+"a": "x",
+"c": "#171616",
+"i": "https://www.silueta.lt/images/uploader/an/anita-elna-maudymosi-kostiumelio-liemenele-3-1.jpg",
+"k": "foto",
+"n": "Juoda su baltais taškeliais"
+},
+"p20526": {
+"a": "x",
+"c": "#c8102e",
+"k": "vardas",
+"n": "Raudona"
+},
+"p20527": {
+"a": "x",
+"c": "#c8102e",
+"k": "vardas",
+"n": "Raudona"
+},
+"p20528": {
+"a": "x",
+"c": "#c8102e",
+"k": "vardas",
+"n": "Raudona"
+},
+"p20530": {
+"a": "x",
+"c": "#9a5b3a",
+"k": "foto",
+"n": "Tamsiai rausva"
+},
+"p20532": {
+"a": "x",
+"c": "#25140a",
+"k": "foto",
+"n": "Tamsiai rausva"
+},
+"p20533": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p20535": {
+"a": "x",
+"c": "#57341f",
+"k": "foto",
+"n": "Tamsiai rausva"
+},
+"p20539": {
+"a": "x",
+"c": "#f4eedd",
+"k": "vardas",
+"n": "Pieno"
+},
+"p20541": {
+"a": "x",
+"c": "#f4eedd",
+"k": "vardas",
+"n": "Pieno"
+},
+"p20542": {
+"a": "x",
+"c": "#efe0c8",
+"k": "vardas",
+"n": "Šampano"
+},
+"p20543": {
+"a": "x",
+"c": "#efe0c8",
+"k": "vardas",
+"n": "Šampano"
+},
+"p20547": {
+"a": "x",
+"c": "#cdaa96",
+"i": "https://www.silueta.lt/images/uploader/me/mey-pure-lines-marskineliai-1-1.jpg",
+"k": "foto",
+"n": "Dryžuota"
+},
+"p20554": {
+"a": "x",
+"c": [
+"#1c1c1c",
+"#ffffff"
+],
+"k": "vardas",
+"n": "Juoda / balta"
+},
+"p20556": {
+"a": "x",
+"c": [
+"#1c1c1c",
+"#ffffff"
+],
+"k": "vardas",
+"n": "Juoda / balta"
+},
+"p20558": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p20559": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p20560": {
+"a": "x",
+"c": "#328286",
+"k": "foto",
+"n": "Turkio"
+},
+"p20565": {
+"a": "x",
+"c": "#7d7553",
+"k": "vardas",
+"n": "Khaki"
+},
+"p20566": {
+"a": "x",
+"c": "#7d7553",
+"k": "vardas",
+"n": "Khaki"
+},
+"p20567": {
+"a": "x",
+"c": "#ca494b",
+"k": "foto",
+"n": "Koralo"
+},
+"p20570": {
+"a": "x",
+"c": "#90025b",
+"k": "foto",
+"n": "Avietinė (raspberry)"
+},
+"p20571": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p20572": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p20573": {
+"a": "x",
+"c": "#926858",
+"i": "https://www.silueta.lt/images/uploader/la/lascana-adelin-leo-papludimio-skraiste-2.jpg",
+"k": "foto",
+"n": "Leo print"
+},
+"p20575": {
+"a": "x",
+"c": "#59372d",
+"i": "https://www.silueta.lt/images/uploader/ro/rodasoleil-leopard-25-papludimio-tunika-suknele-1-1.jpg",
+"k": "foto",
+"n": "Leo print"
+},
+"p20577": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p20578": {
+"a": "x",
+"c": "#7d7553",
+"k": "vardas",
+"n": "Khaki"
+},
+"p20579": {
+"a": "x",
+"c": "#7d7553",
+"k": "vardas",
+"n": "Khaki"
+},
+"p20581": {
+"a": "x",
+"c": "#7d7553",
+"k": "vardas",
+"n": "Khaki"
+},
+"p20585": {
+"a": "x",
+"c": "#7a5236",
+"k": "vardas",
+"n": "Ruda"
+},
+"p20607": {
+"a": "x",
+"c": "#ffffff",
+"k": "vardas",
+"n": "Balta"
+},
+"p20615": {
+"a": "x",
+"c": "#ffffff",
+"k": "vardas",
+"n": "Balta"
+},
+"p20617": {
+"a": "x",
+"c": "#e8a3b8",
+"k": "vardas",
+"n": "Rožinė"
+},
+"p20618": {
+"a": "x",
+"c": "#ffffff",
+"k": "vardas",
+"n": "Balta"
+},
+"p20629": {
+"a": "x",
+"c": "#2f5da8",
+"k": "vardas",
+"n": "Mėlyna"
+},
+"p20630": {
+"a": "x",
+"c": "#2f5da8",
+"k": "vardas",
+"n": "Mėlyna"
+},
+"p20633": {
+"a": "x",
+"c": "#2e6b3f",
+"k": "vardas",
+"n": "Žalia"
+},
+"p20638": {
+"a": "x",
+"c": "#2f5da8",
+"k": "vardas",
+"n": "Mėlyna"
+},
+"p20639": {
+"a": "x",
+"c": "#2f5da8",
+"k": "vardas",
+"n": "Mėlyna"
+},
+"p20670": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p20700": {
+"a": "x",
+"c": "#845747",
+"i": "https://www.silueta.lt/images/uploader/ch/chantelle-soft-stretch-bikini-besiules-kelnaites-leopard-1-1.jpg",
+"k": "foto",
+"n": "Leo print"
+},
+"p20724": {
+"a": "x",
+"c": "#5a2330",
+"k": "foto",
+"n": "Sienna"
+},
+"p20783": {
+"a": "x",
+"c": "#c8102e",
+"k": "vardas",
+"n": "Raudona"
+},
+"p20784": {
+"a": "x",
+"c": "#c8102e",
+"k": "vardas",
+"n": "Raudona"
+},
+"p20786": {
+"a": "x",
+"c": "#1f2a44",
+"k": "vardas",
+"n": "Tamsiai mėlyna"
+},
+"p20787": {
+"a": "x",
+"c": "#1f2a44",
+"k": "vardas",
+"n": "Tamsiai mėlyna"
+},
+"p20794": {
+"a": "x",
+"c": "#dfb8a8",
+"k": "foto",
+"n": "Bronzed taupe (kakavinė)"
+},
+"p20796": {
+"a": "x",
+"c": "#b18271",
+"k": "foto",
+"n": "Bronzed taupe (kakavinė)"
+},
+"p20799": {
+"a": "x",
+"c": "#ac7866",
+"k": "foto",
+"n": "Bronzed taupe (kakavinė)"
+},
+"p20818": {
+"a": "x",
+"c": "#221420",
+"k": "foto",
+"n": "Amethyst Gem"
+},
+"p20819": {
+"a": "x",
+"c": "#271926",
+"k": "foto",
+"n": "Amethyst Gem"
+},
+"p20825": {
+"a": "x",
+"c": "#6d1a2b",
+"k": "vardas",
+"n": "Bordo"
+},
+"p20827": {
+"a": "x",
+"c": "#6d1a2b",
+"k": "vardas",
+"n": "Bordo"
+},
+"p20828": {
+"a": "x",
+"c": "#6d1a2b",
+"k": "vardas",
+"n": "Bordo"
+},
+"p20874": {
+"a": "x",
+"c": "#e8a3b8",
+"k": "vardas",
+"n": "Rožinė"
+},
+"p20879": {
+"a": "x",
+"c": "#2f5da8",
+"k": "vardas",
+"n": "Mėlyna"
+},
+"p20881": {
+"a": "x",
+"c": "#2f5da8",
+"k": "vardas",
+"n": "Mėlyna"
+},
+"p20882": {
+"a": "x",
+"c": "#2f5da8",
+"k": "vardas",
+"n": "Mėlyna"
+},
+"p20883": {
+"a": "x",
+"c": "#2f5da8",
+"k": "vardas",
+"n": "Mėlyna"
+},
+"p20884": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p20886": {
+"a": "x",
+"c": "#2a2521",
+"i": "https://www.silueta.lt/images/uploader/an/anita-active-masazuojancios-tampres-sportui-su-kisenemis-pulse-1.jpg",
+"k": "foto",
+"n": "Juoda raštuota"
+},
+"p20897": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p20900": {
+"a": "x",
+"c": "#6d1a2b",
+"k": "vardas",
+"n": "Bordo"
+},
+"p20901": {
+"a": "x",
+"c": "#2e6b3f",
+"k": "vardas",
+"n": "Žalia"
+},
+"p20902": {
+"a": "x",
+"c": "#2e6b3f",
+"k": "vardas",
+"n": "Žalia"
+},
+"p20903": {
+"a": "x",
+"c": "#2e6b3f",
+"k": "vardas",
+"n": "Žalia"
+},
+"p20907": {
+"a": "x",
+"c": "#7a5236",
+"k": "vardas",
+"n": "Ruda"
+},
+"p20908": {
+"a": "x",
+"c": "#7a5236",
+"k": "vardas",
+"n": "Ruda"
+},
+"p20910": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p20912": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p20914": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p20933": {
+"a": "x",
+"c": "#e8a3b8",
+"k": "vardas",
+"n": "Rožinė"
+},
+"p20970": {
+"a": "x",
+"c": "#471724",
+"k": "foto",
+"n": "Berry"
+},
+"p20972": {
+"a": "x",
+"c": "#9a9a9a",
+"k": "vardas",
+"n": "Pilka"
+},
+"p20973": {
+"a": "x",
+"c": "#4a4a4a",
+"k": "vardas",
+"n": "Tamsiai pilka"
+},
+"p20975": {
+"a": "x",
+"c": "#06c5c7",
+"k": "foto",
+"n": "Turkio"
+},
+"p20976": {
+"a": "x",
+"c": "#07bfc3",
+"k": "foto",
+"n": "Turkio"
+},
+"p20977": {
+"a": "x",
+"c": "#04aaa8",
+"k": "foto",
+"n": "Turkio"
+},
+"p20980": {
+"a": "x",
+"c": "#a98934",
+"k": "foto",
+"n": "Žalia (Golden fern)"
+},
+"p20982": {
+"a": "x",
+"c": "#f8d2d2",
+"k": "foto",
+"n": "Rožinė (Bonbon pink)"
+},
+"p20990": {
+"a": "x",
+"c": "#8f7c47",
+"k": "foto",
+"n": "Žalia (Golden fern)"
+},
+"p21004": {
+"a": "x",
+"c": "#2f5da8",
+"k": "vardas",
+"n": "Mėlyna"
+},
+"p21005": {
+"a": "x",
+"c": "#2f5da8",
+"k": "vardas",
+"n": "Mėlyna"
+},
+"p21007": {
+"a": "x",
+"c": "#2f5da8",
+"k": "vardas",
+"n": "Mėlyna"
+},
+"p21008": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p21009": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p21010": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p21011": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p21013": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p21017": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p21027": {
+"a": "x",
+"c": "#9a9a9a",
+"k": "vardas",
+"n": "Pilka"
+},
+"p21028": {
+"a": "x",
+"c": "#9a9a9a",
+"k": "vardas",
+"n": "Pilka"
+},
+"p21030": {
+"a": "x",
+"c": "#9f7560",
+"i": "https://www.silueta.lt/images/uploader/ch/chantelle-soft-stretch-besiule-liemenele-leopard-print-1.jpg",
+"k": "foto",
+"n": "Leo print"
+},
+"p21031": {
+"a": "x",
+"c": "#efe0c8",
+"k": "vardas",
+"n": "Šampano"
+},
+"p21033": {
+"a": "x",
+"c": "#efe0c8",
+"k": "vardas",
+"n": "Šampano"
+},
+"p21034": {
+"a": "x",
+"c": "#efe0c8",
+"k": "vardas",
+"n": "Šampano"
+},
+"p21035": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p21036": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p21037": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p21039": {
+"a": "x",
+"c": "#0c82b2",
+"k": "foto",
+"n": "Žydra"
+},
+"p21041": {
+"a": "x",
+"c": "#027db1",
+"k": "foto",
+"n": "Žydra"
+},
+"p21042": {
+"a": "x",
+"c": "#4f9799",
+"k": "foto",
+"n": "Turkio"
+},
+"p21044": {
+"a": "x",
+"c": "#226465",
+"k": "foto",
+"n": "Turkio"
+},
+"p21045": {
+"a": "x",
+"c": "#2b6f6f",
+"k": "foto",
+"n": "Turkio"
+},
+"p35662": {
+"a": "x",
+"c": "#3e8589",
+"k": "foto",
+"n": "Turkio"
+},
+"p35663": {
+"a": "x",
+"c": "#e8a3b8",
+"k": "vardas",
+"n": "Rožinė"
+},
+"p35664": {
+"a": "x",
+"c": "#e8a3b8",
+"k": "vardas",
+"n": "Rožinė"
+},
+"p35666": {
+"a": "x",
+"c": "#e8a3b8",
+"k": "vardas",
+"n": "Rožinė"
+},
+"p35667": {
+"a": "x",
+"c": "#2e6b3f",
+"k": "vardas",
+"n": "Žalia"
+},
+"p35668": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p35669": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p35684": {
+"a": "x",
+"c": "#9a9a9a",
+"k": "vardas",
+"n": "Pilka"
+},
+"p35685": {
+"a": "x",
+"c": "#9a9a9a",
+"k": "vardas",
+"n": "Pilka"
+},
+"p35688": {
+"a": "x",
+"c": "#9a9a9a",
+"k": "vardas",
+"n": "Pilka"
+},
+"p35692": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p35697": {
+"a": "x",
+"c": "#e6cabe",
+"k": "foto",
+"n": "Rožinė (Pearly Pink)"
+},
+"p35698": {
+"a": "x",
+"c": "#80472c",
+"k": "foto",
+"n": "Rožinė (Pearly Pink)"
+},
+"p35699": {
+"a": "x",
+"c": "#f5dbd1",
+"k": "foto",
+"n": "Rožinė (Pearly Pink)"
+},
+"p35700": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p35701": {
+"a": "x",
+"c": "#7a5236",
+"k": "vardas",
+"n": "Ruda"
+},
+"p35702": {
+"a": "x",
+"c": "#68633c",
+"k": "foto",
+"n": "Tamsiai žalia"
+},
+"p35703": {
+"a": "x",
+"c": "#7a5236",
+"k": "vardas",
+"n": "Ruda"
+},
+"p35705": {
+"a": "x",
+"c": "#7a5236",
+"k": "vardas",
+"n": "Ruda"
+},
+"p35727": {
+"a": "x",
+"c": "#2d261e",
+"k": "foto",
+"n": "Jungle"
+},
+"p35728": {
+"a": "x",
+"c": "#342b24",
+"k": "foto",
+"n": "Jungle"
+},
+"p35729": {
+"a": "x",
+"c": "#2b261f",
+"k": "foto",
+"n": "Jungle"
+},
+"p35746": {
+"a": "x",
+"c": "#03aba7",
+"k": "foto",
+"n": "Turkio"
+},
+"p35747": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p35748": {
+"a": "x",
+"c": "#2f5da8",
+"k": "vardas",
+"n": "Mėlyna"
+},
+"p35749": {
+"a": "x",
+"c": "#2f5da8",
+"k": "vardas",
+"n": "Mėlyna"
+},
+"p35750": {
+"a": "x",
+"c": "#2f5da8",
+"k": "vardas",
+"n": "Mėlyna"
+},
+"p35751": {
+"a": "x",
+"c": "#2f5da8",
+"k": "vardas",
+"n": "Mėlyna"
+},
+"p35752": {
+"a": "x",
+"c": "#3e5fc9",
+"k": "foto",
+"n": "Mėlyna (Electric Blue)"
+},
+"p35753": {
+"a": "x",
+"c": "#1d3385",
+"k": "foto",
+"n": "Mėlyna (Electric Blue)"
+},
+"p35754": {
+"a": "x",
+"c": "#163692",
+"k": "foto",
+"n": "Mėlyna (Electric Blue)"
+},
+"p35759": {
+"a": "x",
+"c": "#1f2a44",
+"k": "vardas",
+"n": "Tamsiai mėlyna"
+},
+"p35793": {
+"a": "x",
+"c": "#7a5236",
+"k": "vardas",
+"n": "Ruda"
+},
+"p35794": {
+"a": "x",
+"c": "#7a5236",
+"k": "vardas",
+"n": "Ruda"
+},
+"p35795": {
+"a": "x",
+"c": "#e7d0c9",
+"k": "foto",
+"n": "Kreminė"
+},
+"p35796": {
+"a": "x",
+"c": "#e3cfca",
+"k": "foto",
+"n": "Kreminė"
+},
+"p35798": {
+"a": "x",
+"c": "#4d8a94",
+"k": "foto",
+"n": "Žalia (Teal Dream)"
+},
+"p35799": {
+"a": "x",
+"c": "#eb959b",
+"k": "foto",
+"n": "Rožinė (Pink Nectar)"
+},
+"p35800": {
+"a": "x",
+"c": "#9aaa9c",
+"k": "foto",
+"n": "Žalia (Teal Dream)"
+},
+"p35801": {
+"a": "x",
+"c": "#627f79",
+"k": "foto",
+"n": "Žalia (Teal Dream)"
+},
+"p35802": {
+"a": "x",
+"c": "#6f4827",
+"k": "foto",
+"n": "Aukso (Gold Rush)"
+},
+"p35803": {
+"a": "x",
+"c": "#5b3820",
+"k": "foto",
+"n": "Aukso (Gold Rush)"
+},
+"p35804": {
+"a": "x",
+"c": "#543420",
+"k": "foto",
+"n": "Aukso (Gold Rush)"
+},
+"p35805": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p35807": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p35808": {
+"a": "x",
+"c": "#2b63ac",
+"k": "foto",
+"n": "Tamsiai mėlyna (sapphire)"
+},
+"p35809": {
+"a": "x",
+"c": "#bb7a4a",
+"k": "foto",
+"n": "Tamsiai mėlyna (sapphire)"
+},
+"p35810": {
+"a": "x",
+"c": "#f3eee2",
+"k": "vardas",
+"n": "Balta (ecru)"
+},
+"p35811": {
+"a": "x",
+"c": "#f3eee2",
+"k": "vardas",
+"n": "Balta (ecru)"
+},
+"p35812": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p35813": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p35815": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p35816": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p35818": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p35819": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p35820": {
+"a": "x",
+"c": "#6b3f8f",
+"k": "vardas",
+"n": "Violetinė"
+},
+"p35821": {
+"a": "x",
+"c": "#6b3f8f",
+"k": "vardas",
+"n": "Violetinė"
+},
+"p35822": {
+"a": "x",
+"c": "#6b3f8f",
+"k": "vardas",
+"n": "Violetinė"
+},
+"p35823": {
+"a": "x",
+"c": "#6b3f8f",
+"k": "vardas",
+"n": "Violetinė"
+},
+"p35824": {
+"a": "x",
+"c": "#1f2a44",
+"k": "vardas",
+"n": "Tamsiai mėlyna"
+},
+"p35828": {
+"a": "x",
+"c": "#1f2a44",
+"k": "vardas",
+"n": "Tamsiai mėlyna"
+},
+"p35829": {
+"a": "x",
+"c": "#2e6b3f",
+"k": "vardas",
+"n": "Žalia"
+},
+"p35830": {
+"a": "x",
+"c": "#1f2a44",
+"k": "vardas",
+"n": "Tamsiai mėlyna"
+},
+"p35831": {
+"a": "x",
+"c": "#1f2a44",
+"k": "vardas",
+"n": "Tamsiai mėlyna"
+},
+"p35832": {
+"a": "x",
+"c": "#1f2a44",
+"k": "vardas",
+"n": "Tamsiai mėlyna"
+},
+"p35833": {
+"a": "x",
+"c": "#1f2a44",
+"k": "vardas",
+"n": "Tamsiai mėlyna"
+},
+"p35834": {
+"a": "x",
+"c": "#1f2a44",
+"k": "vardas",
+"n": "Tamsiai mėlyna"
+},
+"p35847": {
+"a": "x",
+"c": "#6b3f8f",
+"k": "vardas",
+"n": "Violetinė"
+},
+"p35848": {
+"a": "x",
+"c": "#7d7553",
+"k": "vardas",
+"n": "Khaki"
+},
+"p35849": {
+"a": "x",
+"c": "#c8102e",
+"k": "vardas",
+"n": "Raudona"
+},
+"p35851": {
+"a": "x",
+"c": "#2f5da8",
+"k": "vardas",
+"n": "Mėlyna"
+},
+"p35852": {
+"a": "x",
+"c": "#ef7d22",
+"k": "vardas",
+"n": "Oranžinė"
+},
+"p35853": {
+"a": "x",
+"c": "#f24396",
+"k": "foto",
+"n": "Fuchia"
+},
+"p35854": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p35855": {
+"a": "x",
+"c": "#1f2a44",
+"k": "vardas",
+"n": "Tamsiai mėlyna"
+},
+"p35856": {
+"a": "x",
+"c": "#ffffff",
+"k": "vardas",
+"n": "Balta"
+},
+"p35858": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p35867": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p35868": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p35881": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p35886": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p35887": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p35892": {
+"a": "x",
+"c": "#ef7d22",
+"k": "vardas",
+"n": "Oranžinė"
+},
+"p35895": {
+"a": "x",
+"c": "#ef7d22",
+"k": "vardas",
+"n": "Oranžinė"
+},
+"p35898": {
+"a": "x",
+"c": "#ef7d22",
+"k": "vardas",
+"n": "Oranžinė"
+},
+"p35899": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p35900": {
+"a": "x",
+"c": "#2e6b3f",
+"k": "vardas",
+"n": "Žalia"
+},
+"p35901": {
+"a": "x",
+"c": "#1f2a44",
+"k": "vardas",
+"n": "Tamsiai mėlyna"
+},
+"p35902": {
+"a": "x",
+"c": "#c8102e",
+"k": "vardas",
+"n": "Raudona"
+},
+"p35904": {
+"a": "x",
+"c": "#1f2a44",
+"k": "vardas",
+"n": "Tamsiai mėlyna"
+},
+"p35905": {
+"a": "x",
+"c": "#9a9a9a",
+"k": "vardas",
+"n": "Pilka"
+},
+"p35906": {
+"a": "x",
+"c": "#1f2a44",
+"k": "vardas",
+"n": "Tamsiai mėlyna"
+},
+"p35907": {
+"a": "x",
+"c": "#9a9a9a",
+"k": "vardas",
+"n": "Pilka"
+},
+"p35909": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p35910": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p35911": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p35946": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p35947": {
+"a": "x",
+"c": "#1f2a44",
+"k": "vardas",
+"n": "Tamsiai mėlyna"
+},
+"p35948": {
+"a": "x",
+"c": "#2e6b3f",
+"k": "vardas",
+"n": "Žalia"
+},
+"p35949": {
+"a": "x",
+"c": "#2f5da8",
+"k": "vardas",
+"n": "Mėlyna"
+},
+"p35960": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p35963": {
+"a": "x",
+"c": "#2165a0",
+"k": "foto",
+"n": "Melsva"
+},
+"p35978": {
+"a": "x",
+"c": "#e8a3b8",
+"k": "vardas",
+"n": "Rožinė"
+},
+"p35979": {
+"a": "x",
+"c": "#e8a3b8",
+"k": "vardas",
+"n": "Rožinė"
+},
+"p35980": {
+"a": "x",
+"c": "#e8a3b8",
+"k": "vardas",
+"n": "Rožinė"
+},
+"p45887": {
+"a": "x",
+"c": "#e8a3b8",
+"k": "vardas",
+"n": "Rožinė"
+},
+"p45888": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p45889": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p45890": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p45891": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p45892": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p45893": {
+"a": "x",
+"c": "#e8a3b8",
+"k": "vardas",
+"n": "Rožinė"
+},
+"p45902": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p45906": {
+"a": "x",
+"c": "#332a27",
+"k": "foto",
+"n": "Melsva"
+},
+"p45910": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p45911": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p45912": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p45919": {
+"a": "x",
+"c": "#2e6b3f",
+"k": "vardas",
+"n": "Smaragdinė (žalia)"
+},
+"p45920": {
+"a": "x",
+"c": "#efe0c8",
+"k": "vardas",
+"n": "Šampano"
+},
+"p45924": {
+"a": "x",
+"c": "#2e6b3f",
+"k": "vardas",
+"n": "Žalia"
+},
+"p45925": {
+"a": "x",
+"c": "#634635",
+"i": "https://www.silueta.lt/images/uploader/an/anita-active-air-control-sportine-liemenele-gold-cat-3-1.jpg",
+"k": "foto",
+"n": "Leo print"
+},
+"p45926": {
+"a": "x",
+"c": "#292019",
+"i": "https://www.silueta.lt/images/uploader/an/anita-active-masazuojancios-tampres-sportui-orinoco-kopija-4-1.jpg",
+"k": "foto",
+"n": "Leo print"
+},
+"p45933": {
+"a": "x",
+"c": "#7d7553",
+"k": "vardas",
+"n": "Khaki"
+},
+"p45934": {
+"a": "x",
+"c": "#7d7553",
+"k": "vardas",
+"n": "Khaki"
+},
+"p45935": {
+"a": "x",
+"c": "#7d7553",
+"k": "vardas",
+"n": "Khaki"
+},
+"p45936": {
+"a": "x",
+"c": "#7d7553",
+"k": "vardas",
+"n": "Khaki"
+},
+"p45937": {
+"a": "x",
+"c": "#7d7553",
+"k": "vardas",
+"n": "Khaki"
+},
+"p45940": {
+"a": "x",
+"c": "#331216",
+"k": "foto",
+"n": "Fig"
+},
+"p45941": {
+"a": "x",
+"c": "#4a182a",
+"k": "foto",
+"n": "Fig"
+},
+"p45942": {
+"a": "x",
+"c": "#f4eedd",
+"k": "vardas",
+"n": "Dramblio kaulo"
+},
+"p45943": {
+"a": "x",
+"c": "#f4eedd",
+"k": "vardas",
+"n": "Dramblio kaulo"
+},
+"p45945": {
+"a": "x",
+"c": "#f4eedd",
+"k": "vardas",
+"n": "Dramblio kaulo"
+},
+"p45946": {
+"a": "x",
+"c": "#1f2a44",
+"k": "vardas",
+"n": "Tamsiai mėlyna"
+},
+"p45949": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p45950": {
+"a": "x",
+"c": "#1f2a44",
+"k": "vardas",
+"n": "Tamsiai mėlyna"
+},
+"p45952": {
+"a": "x",
+"c": "#1f2a44",
+"k": "vardas",
+"n": "Tamsiai mėlyna"
+},
+"p45953": {
+"a": "x",
+"c": "#f4eedd",
+"k": "vardas",
+"n": "Dramblio kaulo"
+},
+"p45954": {
+"a": "x",
+"c": "#1f2a44",
+"k": "vardas",
+"n": "Tamsiai mėlyna"
+},
+"p45957": {
+"a": "x",
+"c": "#6d1a2b",
+"k": "vardas",
+"n": "Bordo"
+},
+"p45958": {
+"a": "x",
+"c": "#6d1a2b",
+"k": "vardas",
+"n": "Bordo"
+},
+"p45959": {
+"a": "x",
+"c": "#6d1a2b",
+"k": "vardas",
+"n": "Bordo"
+},
+"p45960": {
+"a": "x",
+"c": "#6d1a2b",
+"k": "vardas",
+"n": "Bordo"
+},
+"p45963": {
+"a": "x",
+"c": "#2f5da8",
+"k": "vardas",
+"n": "Mėlyna"
+},
+"p45965": {
+"a": "x",
+"c": "#7a5236",
+"k": "vardas",
+"n": "Ruda"
+},
+"p45966": {
+"a": "x",
+"c": "#7d7553",
+"k": "vardas",
+"n": "Khaki"
+},
+"p45968": {
+"a": "x",
+"c": "#c9a2a3",
+"k": "foto",
+"n": "Rose"
+},
+"p45973": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p45989": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p45991": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p45997": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p45999": {
+"a": "x",
+"c": "#2e6b3f",
+"k": "vardas",
+"n": "Žalia"
+},
+"p46000": {
+"a": "x",
+"c": "#2e6b3f",
+"k": "vardas",
+"n": "Žalia"
+},
+"p46001": {
+"a": "x",
+"c": "#2e6b3f",
+"k": "vardas",
+"n": "Žalia"
+},
+"p46002": {
+"a": "x",
+"c": "#6d1a2b",
+"k": "vardas",
+"n": "Bordo"
+},
+"p46003": {
+"a": "x",
+"c": "#6d1a2b",
+"k": "vardas",
+"n": "Bordo"
+},
+"p46004": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p46006": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p46007": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p46008": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p46009": {
+"a": "x",
+"c": "#1f2a44",
+"k": "vardas",
+"n": "Tamsiai mėlyna"
+},
+"p46010": {
+"a": "x",
+"c": "#6d1a2b",
+"k": "vardas",
+"n": "Bordo"
+},
+"p46017": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p46018": {
+"a": "x",
+"c": "#7a5236",
+"k": "vardas",
+"n": "Ruda"
+},
+"p46019": {
+"a": "x",
+"c": "#9b9390",
+"k": "foto",
+"n": "Kreminė"
+},
+"p46020": {
+"a": "x",
+"c": "#2f5da8",
+"k": "vardas",
+"n": "Mėlyna"
+},
+"p46021": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p46023": {
+"a": "x",
+"c": "#2e6b3f",
+"k": "vardas",
+"n": "Žalia"
+},
+"p46024": {
+"a": "x",
+"c": "#f4eedd",
+"k": "vardas",
+"n": "Dramblio kaulo"
+},
+"p46042": {
+"a": "x",
+"c": "#6d1a2b",
+"k": "vardas",
+"n": "Bordo"
+},
+"p46044": {
+"a": "x",
+"c": "#bd9a7f",
+"k": "foto",
+"n": "Sand (smėlio)"
+},
+"p46048": {
+"a": "x",
+"c": "#a6816e",
+"k": "foto",
+"n": "Sand (smėlio)"
+},
+"p48192": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p48193": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p48194": {
+"a": "x",
+"c": "#6d1a2b",
+"k": "vardas",
+"n": "Bordo"
+},
+"p48195": {
+"a": "x",
+"c": "#6d1a2b",
+"k": "vardas",
+"n": "Bordo"
+},
+"p48196": {
+"a": "x",
+"c": "#6d1a2b",
+"k": "vardas",
+"n": "Bordo"
+},
+"p48199": {
+"a": "x",
+"c": "#362c22",
+"i": "https://www.silueta.lt/images/uploader/an/anita-essential-marskineliai-su-liemenele-gold-cat-1.jpg",
+"k": "foto",
+"n": "Leo print"
+},
+"p48211": {
+"a": "x",
+"c": "#7a5236",
+"k": "vardas",
+"n": "Ruda"
+},
+"p48219": {
+"a": "x",
+"c": "#6d1a2b",
+"k": "vardas",
+"n": "Bordo"
+},
+"p48221": {
+"a": "x",
+"c": "#7a5236",
+"k": "vardas",
+"n": "Ruda"
+},
+"p48222": {
+"a": "x",
+"c": "#7a5236",
+"k": "vardas",
+"n": "Ruda"
+},
+"p48223": {
+"a": "x",
+"c": "#2f5da8",
+"k": "vardas",
+"n": "Mėlyna"
+},
+"p48224": {
+"a": "x",
+"c": "#2f5da8",
+"k": "vardas",
+"n": "Mėlyna"
+},
+"p48225": {
+"a": "x",
+"c": "#2f5da8",
+"k": "vardas",
+"n": "Mėlyna"
+},
+"p48226": {
+"a": "x",
+"c": "#6d1a2b",
+"k": "vardas",
+"n": "Bordo"
+},
+"p48227": {
+"a": "x",
+"c": "#e1c9bc",
+"k": "foto",
+"n": "Sand (smėlio)"
+},
+"p48228": {
+"a": "x",
+"c": "#cbab97",
+"k": "foto",
+"n": "Sand (smėlio)"
+},
+"p48229": {
+"a": "x",
+"c": "#9a9a9a",
+"k": "vardas",
+"n": "Pilka"
+},
+"p48230": {
+"a": "x",
+"c": "#7a5236",
+"k": "vardas",
+"n": "Ruda"
+},
+"p48231": {
+"a": "x",
+"c": "#6d1a2b",
+"k": "vardas",
+"n": "Bordo"
+},
+"p48232": {
+"a": "x",
+"c": "#d1b7aa",
+"k": "foto",
+"n": "Sand (smėlio)"
+},
+"p48233": {
+"a": "x",
+"c": "#7a5236",
+"k": "vardas",
+"n": "Ruda"
+},
+"p48235": {
+"a": "x",
+"c": "#c8102e",
+"k": "vardas",
+"n": "Raudona"
+},
+"p48236": {
+"a": "x",
+"c": "#7a5236",
+"k": "vardas",
+"n": "Ruda"
+},
+"p48237": {
+"a": "x",
+"c": "#7a5236",
+"k": "vardas",
+"n": "Ruda"
+},
+"p48239": {
+"a": "x",
+"c": "#6d1a2b",
+"k": "vardas",
+"n": "Bordo"
+},
+"p48240": {
+"a": "x",
+"c": "#c8102e",
+"k": "vardas",
+"n": "Raudona"
+},
+"p48242": {
+"a": "x",
+"c": "#6d1a2b",
+"k": "vardas",
+"n": "Bordo"
+},
+"p48244": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p48245": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p48247": {
+"a": "x",
+"c": "#6d1a2b",
+"k": "vardas",
+"n": "Bordo"
+},
+"p48251": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p48257": {
+"a": "x",
+"c": "#07c8b4",
+"k": "foto",
+"n": "Turkio"
+},
+"p48259": {
+"a": "x",
+"c": "#04cdbe",
+"k": "foto",
+"n": "Turkio"
+},
+"p48260": {
+"a": "x",
+"c": "#06d1c1",
+"k": "foto",
+"n": "Turkio"
+},
+"p48261": {
+"a": "x",
+"c": "#754e48",
+"k": "foto",
+"n": "Taupe"
+},
+"p48262": {
+"a": "x",
+"c": "#c7a192",
+"k": "foto",
+"n": "Taupe"
+},
+"p48274": {
+"a": "x",
+"c": "#0db0c0",
+"k": "foto",
+"n": "Turkio"
+},
+"p48275": {
+"a": "x",
+"c": "#04799a",
+"k": "foto",
+"n": "Turkio"
+},
+"p48276": {
+"a": "x",
+"c": "#c8102e",
+"k": "vardas",
+"n": "Raudona"
+},
+"p48277": {
+"a": "x",
+"c": "#c8102e",
+"k": "vardas",
+"n": "Raudona"
+},
+"p48278": {
+"a": "x",
+"c": "#2e6b3f",
+"k": "vardas",
+"n": "Žalia"
+},
+"p48279": {
+"a": "x",
+"c": "#2e6b3f",
+"k": "vardas",
+"n": "Žalia"
+},
+"p48280": {
+"a": "x",
+"c": "#2e6b3f",
+"k": "vardas",
+"n": "Žalia"
+},
+"p48281": {
+"a": "x",
+"c": "#2e6b3f",
+"k": "vardas",
+"n": "Žalia"
+},
+"p48285": {
+"a": "x",
+"c": "#79462b",
+"k": "foto",
+"n": "Aukso (Gold Rush)"
+},
+"p48286": {
+"a": "x",
+"c": "#6f422b",
+"k": "foto",
+"n": "Aukso (Gold Rush)"
+},
+"p48287": {
+"a": "x",
+"c": "#70412a",
+"k": "foto",
+"n": "Aukso (Gold Rush)"
+},
+"p48288": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p48289": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p48290": {
+"a": "x",
+"c": "#ffffff",
+"k": "vardas",
+"n": "Balta"
+},
+"p48291": {
+"a": "x",
+"c": "#ffffff",
+"k": "vardas",
+"n": "Balta"
+},
+"p48294": {
+"a": "x",
+"c": "#7d7553",
+"k": "vardas",
+"n": "Khaki"
+},
+"p48295": {
+"a": "x",
+"c": "#7d7553",
+"k": "vardas",
+"n": "Khaki"
+},
+"p48296": {
+"a": "x",
+"c": "#7d7553",
+"k": "vardas",
+"n": "Khaki"
+},
+"p48297": {
+"a": "x",
+"c": "#7d7553",
+"k": "vardas",
+"n": "Khaki"
+},
+"p48298": {
+"a": "x",
+"c": "#7d7553",
+"k": "vardas",
+"n": "Khaki"
+},
+"p48299": {
+"a": "x",
+"c": "#7d7553",
+"k": "vardas",
+"n": "Khaki"
+},
+"p48300": {
+"a": "x",
+"c": "#7d7553",
+"k": "vardas",
+"n": "Khaki"
+},
+"p48301": {
+"a": "x",
+"c": "#7d7553",
+"k": "vardas",
+"n": "Khaki"
+},
+"p48302": {
+"a": "x",
+"c": "#7d7553",
+"k": "vardas",
+"n": "Khaki"
+},
+"p48303": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p48304": {
+"a": "x",
+"c": "#2e6b3f",
+"k": "vardas",
+"n": "Žalia"
+},
+"p48305": {
+"a": "x",
+"c": "#2f5da8",
+"k": "vardas",
+"n": "Mėlyna"
+},
+"p48306": {
+"a": "x",
+"c": "#411e1c",
+"k": "foto",
+"n": "Macadamia"
+},
+"p48309": {
+"a": "x",
+"c": "#f4eedd",
+"k": "vardas",
+"n": "Dramblio kaulo"
+},
+"p48310": {
+"a": "x",
+"c": "#e1d0c6",
+"k": "foto",
+"n": "Sand (smėlio)"
+},
+"p5820": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p5821": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p5822": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p5823": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p7599": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p9219": {
+"a": "x",
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"p9236": {
+"a": "x",
+"c": "#d1b6a7",
+"k": "foto",
+"n": "Kūno tamsi"
 }
 }

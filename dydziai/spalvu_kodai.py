@@ -26,6 +26,7 @@ VARDAI = [
     (r'^mėlyna$', '#2f5da8'),
     (r'^pilka$', '#9a9a9a'),
     (r'^tamsiai pilka$|^antracite|^charcoal', '#4a4a4a'),
+    (r'^tamsiai ruda$', '#4b3020'),
     (r'^šviesiai pilka$', '#cfcfcf'),
     (r'^žalia$', '#2e6b3f'),
     (r'^rožinė$', '#e8a3b8'),
@@ -47,6 +48,12 @@ def is_vardo(n):
     for rx, c in VARDAI:
         if re.search(rx, v):
             return c
+    # „Nero (juoda)“, „Blu Scuro (tamsiai mėlyna)“: lietuviškas vardas skliaustuose
+    sk = re.search(r'\(([^)]+)\)', v)
+    if sk:
+        for rx, c in VARDAI:
+            if re.search(rx, sk.group(1).strip()):
+                return c
     return None
 
 

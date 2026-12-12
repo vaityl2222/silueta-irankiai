@@ -28,7 +28,7 @@ import spalvu_kodai
 AUKSTAS = os.path.dirname(os.path.abspath(__file__))
 UA = {'User-Agent': 'Mozilla/5.0 (silueta-dydziai)'}
 DYDZIO_ATTR = {'158', '152'}          # Liemenėlės dydis, Dydis
-SPALVOS_ATTR = '156'
+SPALVOS_ATTR = ('156', '153')         # Spalva, Kojinių spalva
 PAUZE = 0.5
 CUPS = ['AA', 'A', 'B', 'C', 'D', 'DD', 'E', 'F', 'FF', 'G', 'GG', 'H', 'HH', 'I', 'J', 'JJ',
         'K', 'KK', 'L', 'M', 'N', 'O', 'P']
@@ -70,16 +70,19 @@ def zemelapis():
 
 
 def spalvos_is_puslapio(h):
-    """[(value id, pavadinimas, varianto nuotrauka)] iš spalvos pasirinkimo (atributas 156)."""
-    sel = re.search(r'<select[^>]*id="option_name-' + SPALVOS_ATTR + r'"[^>]*>(.*?)</select>', h, re.S)
-    if not sel:
-        return []
-    foto = {}
-    for v, u in re.findall(r'data-attribute_id="' + SPALVOS_ATTR + r'"\s*data-value_id="(\d+)"\s*'
-                           r'style="background-image:url\(\'([^\']+)\'\)', h):
-        foto[v] = u
-    return [(om.group(1), H.unescape(om.group(2)).strip(), foto.get(om.group(1)))
-            for om in re.finditer(r'<option\s+value="(\d+)"[^>]*>([^<]*)', sel.group(1))]
+    """[(value id, pavadinimas, varianto nuotrauka, atributas)] iš spalvos pasirinkimų (156, 153)."""
+    rez = []
+    for attr in SPALVOS_ATTR:
+        sel = re.search(r'<select[^>]*id="option_name-' + attr + r'"[^>]*>(.*?)</select>', h, re.S)
+        if not sel:
+            continue
+        foto = {}
+        for v, u in re.findall(r'data-attribute_id="' + attr + r'"\s*data-value_id="(\d+)"\s*'
+                               r'style="background-image:url\(\'([^\']+)\'\)', h):
+            foto[v] = u
+        rez += [(om.group(1), H.unescape(om.group(2)).strip(), foto.get(om.group(1)), attr)
+                for om in re.finditer(r'<option\s+value="(\d+)"[^>]*>([^<]*)', sel.group(1))]
+    return rez
 
 
 def turimos_kombinacijos(h):
@@ -106,7 +109,18 @@ def analizuoti(h, zem):
     pid = m.group(1)
     instock = turimos_kombinacijos(h)
     spalvos = spalvos_is_puslapio(h)
-    spalvos_yra = [v for v, n, f in spalvos if any(v in k for k in instock)]
+    spalvos_yra = [v for v, n, f, a in spalvos if any(v in k for k in instock)]
+    if not spalvos:
+        # vienos spalvos prekė be spalvos varianto: spalva iš savybės „Spalva“ (Vaiva 2026-12-12)
+        sm = re.search(r'data-attribute-name="Spalva"\s+data-attribute-values=\'([^\']*)\'', h)
+        try:
+            vardai_sp = [H.unescape(x).strip() for x in json.loads(H.unescape(sm.group(1)))] if sm else []
+        except Exception:
+            vardai_sp = []
+        if vardai_sp:
+            og = re.search(r'<meta property="og:image" content="([^"]+)"', h)
+            spalvos = [('p' + pid, ' / '.join(vardai_sp), og.group(1) if og else None, 'x')]
+            spalvos_yra = ['p' + pid] if instock else []
     dyd = []                                   # (attr, value id, pavadinimas)
     for sm in re.finditer(r'<select[^>]*id="option_name-(\d+)"[^>]*>(.*?)</select>', h, re.S):
         if sm.group(1) not in DYDZIO_ATTR:
@@ -183,16 +197,18 @@ def likutis(visi, turimi):
 
 
 def spalvu_irasas(a, lentele):
-    """Turimų spalvų value id sąrašas kortelei (tik jei prekė turi bent 2 spalvas).
+    """Turimų spalvų value id sąrašas kortelei (visoms prekėms, turinčioms spalvos variantą; Vaiva 2026-12-12).
     Naujoms spalvoms lentelėje sukuriamas pasiūlymas (k=vardas/foto); k=ranka niekada neperrašoma."""
     spalvos = a.get('spalvos') or []
-    if len(spalvos) < 2:
+    if not spalvos:
         return None
-    for v, n, f in spalvos:
+    for v, n, f, attr in spalvos:
         if v not in lentele:
             p = spalvu_kodai.pasiulyti(n, f)
             if p:
                 lentele[v] = p
+        if v in lentele and attr != '156':
+            lentele[v]['a'] = attr               # nuorodai: select[153]=...; 'x' - be pasirinkimo
     sar = [v for v in a.get('spalvos_yra', []) if v in lentele]
     return sar or None
 

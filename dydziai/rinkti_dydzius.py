@@ -23,9 +23,12 @@ import time
 import urllib.parse
 import urllib.request
 
+import spalvu_kodai
+
 AUKSTAS = os.path.dirname(os.path.abspath(__file__))
 UA = {'User-Agent': 'Mozilla/5.0 (silueta-dydziai)'}
 DYDZIO_ATTR = {'158', '152'}          # Liemenėlės dydis, Dydis
+SPALVOS_ATTR = '156'
 PAUZE = 0.5
 CUPS = ['AA', 'A', 'B', 'C', 'D', 'DD', 'E', 'F', 'FF', 'G', 'GG', 'H', 'HH', 'I', 'J', 'JJ',
         'K', 'KK', 'L', 'M', 'N', 'O', 'P']
@@ -66,11 +69,44 @@ def zemelapis():
     return zem
 
 
+def spalvos_is_puslapio(h):
+    """[(value id, pavadinimas, varianto nuotrauka)] iš spalvos pasirinkimo (atributas 156)."""
+    sel = re.search(r'<select[^>]*id="option_name-' + SPALVOS_ATTR + r'"[^>]*>(.*?)</select>', h, re.S)
+    if not sel:
+        return []
+    foto = {}
+    for v, u in re.findall(r'data-attribute_id="' + SPALVOS_ATTR + r'"\s*data-value_id="(\d+)"\s*'
+                           r'style="background-image:url\(\'([^\']+)\'\)', h):
+        foto[v] = u
+    return [(om.group(1), H.unescape(om.group(2)).strip(), foto.get(om.group(1)))
+            for om in re.finditer(r'<option\s+value="(\d+)"[^>]*>([^<]*)', sel.group(1))]
+
+
+def turimos_kombinacijos(h):
+    """Value id rinkiniai variantų, kurie schema.org pažymėti InStock."""
+    rez = []
+    for blk in re.findall(r'<script type="application/ld\+json">(.*?)</script>', h, re.S):
+        try:
+            d = json.loads(blk)
+        except Exception:
+            continue
+        for it in (d.get('@graph', [d]) if isinstance(d, dict) else d):
+            if not isinstance(it, dict) or it.get('@type') != 'Product':
+                continue
+            o = it.get('offers') or {}
+            if str(o.get('availability', '')).endswith('InStock'):
+                rez.append({v for a, v in re.findall(r'select%5B(\d+)%5D=(\d+)', o.get('url', ''))})
+    return rez
+
+
 def analizuoti(h, zem):
     m = re.search(r'product-(\d+)', h)
     if not m:
         return None
     pid = m.group(1)
+    instock = turimos_kombinacijos(h)
+    spalvos = spalvos_is_puslapio(h)
+    spalvos_yra = [v for v, n, f in spalvos if any(v in k for k in instock)]
     dyd = []                                   # (attr, value id, pavadinimas)
     for sm in re.finditer(r'<select[^>]*id="option_name-(\d+)"[^>]*>(.*?)</select>', h, re.S):
         if sm.group(1) not in DYDZIO_ATTR:
@@ -78,23 +114,10 @@ def analizuoti(h, zem):
         for om in re.finditer(r'<option\s+value="(\d+)"[^>]*>([^<]*)', sm.group(2)):
             dyd.append((sm.group(1), om.group(1), H.unescape(om.group(2)).strip()))
     if not dyd:
-        return {'pid': pid}
+        return {'pid': pid, 'spalvos': spalvos, 'spalvos_yra': spalvos_yra}
     vardai = {v: n for a, v, n in dyd}
     # turimi: schema.org variantai su InStock
-    yra = set()
-    for blk in re.findall(r'<script type="application/ld\+json">(.*?)</script>', h, re.S):
-        try:
-            d = json.loads(blk)
-        except Exception:
-            continue
-        for it in (d.get('@graph', [d]) if isinstance(d, dict) else d):
-            if it.get('@type') != 'Product':
-                continue
-            o = it.get('offers') or {}
-            if str(o.get('availability', '')).endswith('InStock'):
-                for a, v in re.findall(r'select%5B(\d+)%5D=(\d+)', o.get('url', '')):
-                    if v in vardai:
-                        yra.add(vardai[v])
+    yra = {vardai[v] for k in instock for v in k if v in vardai}
     # išparduoti: out_of_stock_combinations
     attr, v0 = dyd[0][0], dyd[0][1]
     isp = set()
@@ -116,7 +139,8 @@ def analizuoti(h, zem):
         pass
     visi = list(dict.fromkeys([n for a, v, n in dyd] + sorted(isp)))
     turimi = [n for n in visi if n in yra]
-    return {'pid': pid, 'visi': visi, 'turimi': turimi, 'nezinomi': sorted(nezinomi)}
+    return {'pid': pid, 'visi': visi, 'turimi': turimi, 'nezinomi': sorted(nezinomi),
+            'spalvos': spalvos, 'spalvos_yra': spalvos_yra}
 
 
 def rikiuoti(visi, zem_tvarka):
@@ -158,7 +182,24 @@ def likutis(visi, turimi):
     return None
 
 
+def spalvu_irasas(a, lentele):
+    """Turimų spalvų value id sąrašas kortelei (tik jei prekė turi bent 2 spalvas).
+    Naujoms spalvoms lentelėje sukuriamas pasiūlymas (k=vardas/foto); k=ranka niekada neperrašoma."""
+    spalvos = a.get('spalvos') or []
+    if len(spalvos) < 2:
+        return None
+    for v, n, f in spalvos:
+        if v not in lentele:
+            p = spalvu_kodai.pasiulyti(n, f)
+            if p:
+                lentele[v] = p
+    sar = [v for v in a.get('spalvos_yra', []) if v in lentele]
+    return sar or None
+
+
 def main():
+    sl_kelias = os.path.join(AUKSTAS, 'spalvos.json')
+    spalvu_lentele = json.load(open(sl_kelias, encoding='utf-8')) if os.path.exists(sl_kelias) else {}
     zem = zemelapis()
     zem_tvarka = {v[1]: v[2] for v in zem.values()}
     ist_kelias = os.path.join(AUKSTAS, 'istorija.json')
@@ -180,7 +221,10 @@ def main():
         if a is None:
             klaidos += 1
             continue
+        sp = spalvu_irasas(a, spalvu_lentele)
         if not a.get('visi'):
+            if sp:
+                rez[a['pid']] = {'s': sp}
             continue
         nezinomi |= set(a['nezinomi'])
         visi = rikiuoti(list(dict.fromkeys(istorija.get(a['pid'], []) + a['visi'])), zem_tvarka)
@@ -190,11 +234,15 @@ def main():
         l = likutis(visi, turimi)
         if l:
             irasas['l'] = l
+        if sp:
+            irasas['s'] = sp
         rez[a['pid']] = irasas
         if bandymas:
             print(f"{a['pid']:>6} {u.rsplit('/', 1)[-1][:48]:48} | {irasas['d']:14} | "
                   f"{('Liko tik: ' + ', '.join(l)) if isinstance(l, list) else ('Liko nedaug dydžių' if l else '')}"
                   f" | dydžių {len(visi)}, turimi {len(turimi)}")
+    json.dump(spalvu_lentele, open(sl_kelias, 'w', encoding='utf-8'), ensure_ascii=False, indent=0,
+              sort_keys=True)
     if bandymas:
         json.dump(rez, open('dydziai-bandymas.json', 'w', encoding='utf-8'), ensure_ascii=False)
     else:

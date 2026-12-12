@@ -1,0 +1,667 @@
+{
+"1000": {
+"c": "#4a736b",
+"k": "foto",
+"n": "Petrol Green 1664"
+},
+"1001": {
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Black-beige glitter 1836"
+},
+"1002": {
+"c": "#4a4a4a",
+"k": "vardas",
+"n": "Charcoal 1855"
+},
+"1003": {
+"c": "#d2c8bf",
+"k": "foto",
+"n": "White-Beige glitter 5010"
+},
+"1004": {
+"c": "#a78d7a",
+"k": "foto",
+"n": "Taupe glitter 5050"
+},
+"1005": {
+"c": "#5f534d",
+"k": "foto",
+"n": "Mole-Beige glitter 5063"
+},
+"1008": {
+"c": "#334158",
+"k": "foto",
+"n": "Indigo 5252"
+},
+"1009": {
+"c": "#e2d7c4",
+"k": "foto",
+"n": "Velvet stripe ivory 5358"
+},
+"1010": {
+"c": "#456a67",
+"k": "foto",
+"n": "Jungle 5463"
+},
+"1024": {
+"c": "#4f3228",
+"k": "foto",
+"n": "Slim bronze glitter 5563"
+},
+"1027": {
+"c": "#eee3de",
+"k": "foto",
+"n": "Slim rosegold glitter 5624"
+},
+"1028": {
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Velve black 5081"
+},
+"1030": {
+"c": "#333333",
+"k": "foto",
+"n": "Dark grey glitter 1639"
+},
+"1031": {
+"c": "#f4eedd",
+"k": "vardas",
+"n": "Ivory 1654"
+},
+"1032": {
+"c": "#4d3327",
+"k": "foto",
+"n": "Lace brown glitter 5312"
+},
+"1033": {
+"c": "#a27d7d",
+"k": "foto",
+"n": "Plum glitter 5040"
+},
+"1080": {
+"c": "#301f2b",
+"k": "foto",
+"n": "Amethyst"
+},
+"1081": {
+"c": "#f9dfd6",
+"k": "foto",
+"n": "Rausva (Puff pink)"
+},
+"1099": {
+"c": "#b1b1af",
+"k": "foto",
+"n": "Silver glitter 1643"
+},
+"1100": {
+"c": "#6d1a2b",
+"k": "vardas",
+"n": "Bordeau velvet 5138"
+},
+"1101": {
+"c": "#262729",
+"k": "foto",
+"n": "Velvet stripe black 5322"
+},
+"1115": {
+"c": "#5d2c36",
+"k": "foto",
+"n": "Rosewood  5096"
+},
+"1118": {
+"c": "#c2805c",
+"k": "foto",
+"n": "Cinamon"
+},
+"1122": {
+"c": "#4e4a3f",
+"k": "foto",
+"n": "Žalia (Vert Argile)"
+},
+"1123": {
+"c": "#c0a4a2",
+"k": "foto",
+"n": "Rausva (Soft Pink)"
+},
+"1124": {
+"c": "#646071",
+"k": "foto",
+"n": "Pilka (Slate Grey)"
+},
+"1141": {
+"c": "#fe8636",
+"k": "foto",
+"n": "Neon orange 5242"
+},
+"1142": {
+"c": "#6a2532",
+"k": "foto",
+"n": "Light Bordeaux glitter 5001"
+},
+"1143": {
+"c": "#efe0d7",
+"k": "foto",
+"n": "Wheat 5541"
+},
+"1144": {
+"c": "#911024",
+"k": "foto",
+"n": "Velvet Rasberry 5235"
+},
+"1145": {
+"c": "#bf4d48",
+"k": "foto",
+"n": "Deep Coral 1680"
+},
+"1146": {
+"c": "#382d2e",
+"k": "foto",
+"n": "Brown 1649"
+},
+"1158": {
+"c": "#c4bba5",
+"k": "foto",
+"n": "Mix grape yellow 9315"
+},
+"1159": {
+"c": "#ccbfab",
+"k": "foto",
+"n": "Slim mix grape yellow 9302"
+},
+"1160": {
+"c": "#b34c41",
+"k": "foto",
+"n": "Pomerant Glitter 5112"
+},
+"1161": {
+"c": "#a97a66",
+"k": "foto",
+"n": "Macadamia"
+},
+"144": {
+"c": "#c8102e",
+"k": "vardas",
+"n": "Raudona"
+},
+"21": {
+"c": "#1c1c1c",
+"k": "vardas",
+"n": "Juoda"
+},
+"22": {
+"c": "#ffffff",
+"k": "vardas",
+"n": "Balta"
+},
+"226": {
+"c": "#9a9a9a",
+"k": "vardas",
+"n": "Pilka"
+},
+"229": {
+"c": "#e8a3b8",
+"k": "vardas",
+"n": "Rožinė"
+},
+"23": {
+"c": "#f4eedd",
+"k": "vardas",
+"n": "Dramblio kaulo"
+},
+"24": {
+"c": "#f3d0d4",
+"k": "spejimas",
+"n": "Šviesiai rausva (light pink)"
+},
+"25": {
+"c": "#1f2a44",
+"k": "vardas",
+"n": "Tamsiai mėlyna"
+},
+"256": {
+"c": "#e4ddcd",
+"k": "foto",
+"n": "Kreminė"
+},
+"26": {
+"c": "#efe0c8",
+"k": "vardas",
+"n": "Šampano"
+},
+"260": {
+"c": "#c49d91",
+"k": "foto",
+"n": "Kūno"
+},
+"267": {
+"c": "#baa082",
+"k": "foto",
+"n": "Noisette (kūno)"
+},
+"27": {
+"c": "#f0d7c1",
+"k": "foto",
+"n": "Kapučino"
+},
+"332": {
+"c": "#7a5236",
+"k": "vardas",
+"n": "Ruda"
+},
+"340": {
+"c": "#362e2d",
+"k": "foto",
+"n": "Moka (ruda)"
+},
+"344": {
+"c": "#8a6651",
+"k": "spejimas",
+"n": "Nilo (kakavinė)"
+},
+"353": {
+"c": "#c09d99",
+"k": "foto",
+"n": "Berry (kakavinė)"
+},
+"380": {
+"c": "#eee0cd",
+"k": "foto",
+"n": "Latte (kūno šviesi)"
+},
+"397": {
+"c": "#eeeeee",
+"k": "vardas",
+"n": "Permatoma"
+},
+"426": {
+"c": "#7d7553",
+"k": "vardas",
+"n": "Khaki"
+},
+"427": {
+"c": "#987a74",
+"k": "foto",
+"n": "Taupe"
+},
+"447": {
+"c": "#97274d",
+"k": "foto",
+"n": "Avietinė (raspberry)"
+},
+"448": {
+"c": "#c3ac99",
+"k": "foto",
+"n": "Nete (kūno rausva)"
+},
+"462": {
+"c": "#e9d3c2",
+"k": "foto",
+"n": "Kūno (caffe latte)"
+},
+"477": {
+"c": "#6b3f8f",
+"k": "vardas",
+"n": "Violetinė"
+},
+"479": {
+"c": "#d9939b",
+"k": "spejimas",
+"n": "Rose sauvage"
+},
+"483": {
+"c": "#111519",
+"k": "foto",
+"n": "Juoda/Sidabrinė"
+},
+"485": {
+"c": "#6d1a2b",
+"k": "vardas",
+"n": "Bordo"
+},
+"486": {
+"c": "#e6ccba",
+"k": "spejimas",
+"n": "Golden beige (kūno rausva)"
+},
+"515": {
+"c": "#f0e3d9",
+"k": "foto",
+"n": "Silk"
+},
+"517": {
+"c": "#d1beb7",
+"k": "foto",
+"n": "Patine"
+},
+"525": {
+"c": "#4a4a4a",
+"k": "vardas",
+"n": "Tamsiai pilka"
+},
+"532": {
+"c": "#cfcfcf",
+"k": "vardas",
+"n": "Šviesiai pilka"
+},
+"549": {
+"c": "#e9c6c1",
+"k": "spejimas",
+"n": "Rausva (pearl rose)"
+},
+"550": {
+"c": "#e2b4ab",
+"k": "spejimas",
+"n": "Rausva (powder rose)"
+},
+"570": {
+"c": "#efcdc8",
+"k": "spejimas",
+"n": "Šviesi rausva"
+},
+"571": {
+"c": "#7b1a2f",
+"k": "foto",
+"n": "Tamsi raudona (claret red)"
+},
+"601": {
+"c": "#f4eedd",
+"k": "vardas",
+"n": "Pieno"
+},
+"608": {
+"c": "#d8ab90",
+"k": "foto",
+"n": "Kūno (gold)"
+},
+"659": {
+"c": "#ef7d22",
+"k": "vardas",
+"n": "Oranžinė"
+},
+"661": {
+"c": "#ae7754",
+"k": "foto",
+"n": "Caramel"
+},
+"663": {
+"c": "#4a4a4a",
+"k": "vardas",
+"n": "Antracite"
+},
+"665": {
+"c": [
+"#1c1c1c",
+"#9a9a9a"
+],
+"k": "vardas",
+"n": "Juoda/Pilka"
+},
+"667": {
+"c": "#ab7773",
+"k": "foto",
+"n": "Rose brown"
+},
+"668": {
+"c": "#d9c2af",
+"k": "foto",
+"n": "Sand (smėlio)"
+},
+"682": {
+"c": "#b77a77",
+"k": "spejimas",
+"n": "Rosewood (rausva)"
+},
+"694": {
+"c": "#2f5da8",
+"k": "vardas",
+"n": "Mėlyna"
+},
+"696": {
+"c": "#42424d",
+"k": "foto",
+"n": "Tamsiai mėlyna/Sidabrinė"
+},
+"708": {
+"c": "#434a5d",
+"k": "foto",
+"n": "Sky grey"
+},
+"709": {
+"c": "#c99a96",
+"k": "spejimas",
+"n": "Dusty rose"
+},
+"722": {
+"c": "#ead4c7",
+"k": "foto",
+"n": "Rausva (Smart rose)"
+},
+"729": {
+"c": "#2f3633",
+"k": "foto",
+"n": "Jungle"
+},
+"735": {
+"c": "#722f3b",
+"k": "foto",
+"n": "Fig"
+},
+"738": {
+"c": "#3b2c36",
+"k": "foto",
+"n": "Ardoise"
+},
+"740": {
+"c": "#f5e8dd",
+"k": "foto",
+"n": "Kūno šviesi"
+},
+"742": {
+"c": "#65231e",
+"k": "foto",
+"n": "Red pear"
+},
+"743": {
+"c": "#813343",
+"k": "foto",
+"n": "Cherry (vyšnių)"
+},
+"747": {
+"c": "#373744",
+"k": "foto",
+"n": "Shadow blue"
+},
+"748": {
+"c": "#cb8e75",
+"i": "https://www.silueta.lt/images/uploader/33/468x468.g/334044355989-2-1.jpg",
+"k": "foto",
+"n": "Juoda raštuota"
+},
+"749": {
+"c": "#c98a8c",
+"k": "spejimas",
+"n": "Tamsiai rausva"
+},
+"750": {
+"c": "#8a6651",
+"k": "foto",
+"n": "Cocoa (kakavinė)"
+},
+"754": {
+"c": "#e2b7a9",
+"k": "foto",
+"n": "Pink clay (kūno rausva)"
+},
+"755": {
+"c": "#b4c871",
+"k": "foto",
+"n": "Lemon light"
+},
+"757": {
+"c": "#3e3e88",
+"k": "foto",
+"n": "Purple blue"
+},
+"760": {
+"c": "#b25544",
+"k": "foto",
+"n": "Terracotta"
+},
+"772": {
+"c": "#bc896e",
+"i": "https://www.silueta.lt/images/uploader/33/468x468.g/334044365319-1.jpg",
+"k": "foto",
+"n": "Leo blue"
+},
+"774": {
+"c": "#d5cbc2",
+"k": "foto",
+"n": "Perlo"
+},
+"776": {
+"c": "#01515b",
+"k": "foto",
+"n": "Oriental green"
+},
+"790": {
+"c": "#cab7a8",
+"k": "foto",
+"n": "Bailey"
+},
+"791": {
+"c": "#2e6b3f",
+"k": "vardas",
+"n": "Žalia"
+},
+"795": {
+"c": "#c6967c",
+"k": "foto",
+"n": "Kūno tamsi"
+},
+"804": {
+"c": "#951b45",
+"k": "foto",
+"n": "Cherry red (avietinė)"
+},
+"806": {
+"c": "#4b3020",
+"k": "vardas",
+"n": "Tamsiai ruda"
+},
+"807": {
+"c": "#b08a66",
+"k": "vardas",
+"n": "Šviesiai ruda"
+},
+"819": {
+"c": "#e8cec4",
+"k": "foto",
+"n": "Dusky pink (tamsiai rožinė)"
+},
+"820": {
+"c": "#bfa08b",
+"k": "foto",
+"n": "Coffee latte"
+},
+"833": {
+"c": "#fad3bf",
+"k": "foto",
+"n": "Blush (perlo)"
+},
+"834": {
+"c": "#6b2340",
+"k": "spejimas",
+"n": "Berry"
+},
+"837": {
+"c": "#8c7a6f",
+"k": "foto",
+"n": "Deep taupe (šviesi ruda)"
+},
+"888": {
+"c": "#d6c1ba",
+"k": "foto",
+"n": "Blossom (kūno rausva)"
+},
+"892": {
+"c": "#f1e7dc",
+"k": "foto",
+"n": "Crystal"
+},
+"894": {
+"c": "#94454a",
+"k": "foto",
+"n": "Sepia"
+},
+"895": {
+"c": "#32413a",
+"k": "foto",
+"n": "Empire Green"
+},
+"902": {
+"c": "#c9b4ab",
+"k": "foto",
+"n": "Rose"
+},
+"955": {
+"c": "#dd0f6e",
+"k": "foto",
+"n": "Sunset"
+},
+"959": {
+"c": "#6e2b3d",
+"k": "foto",
+"n": "Sienna"
+},
+"960": {
+"c": "#6a9293",
+"k": "foto",
+"n": "Ondin"
+},
+"964": {
+"c": "#f3ece0",
+"k": "spejimas",
+"n": "Gardenia"
+},
+"965": {
+"c": "#008669",
+"k": "foto",
+"n": "Racing Green"
+},
+"976": {
+"c": "#21223a",
+"k": "foto",
+"n": "Tamsiai mėlyna (Ultramarine)"
+},
+"984": {
+"c": "#ddbaa3",
+"k": "foto",
+"n": "Kūno (kapučino)"
+},
+"989": {
+"c": "#f4eedd",
+"k": "vardas",
+"n": "Ivory"
+},
+"990": {
+"c": "#8b4b4b",
+"k": "foto",
+"n": "Rose Des Bois"
+},
+"991": {
+"c": "#f1c3cc",
+"k": "spejimas",
+"n": "Rožinė (Pastel pink)"
+},
+"998": {
+"c": "#9f8969",
+"k": "foto",
+"n": "Beige 1640"
+},
+"999": {
+"c": "#1f2a44",
+"k": "vardas",
+"n": "Navy 1657"
+}
+}

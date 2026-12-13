@@ -15,7 +15,7 @@ concurrency:
 jobs:
   rinkti:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 300   # perėjimas ~2 val.; pirmą kartą su naujomis nuotraukomis ilgiau
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

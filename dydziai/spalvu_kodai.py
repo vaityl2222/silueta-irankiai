@@ -48,6 +48,12 @@ def is_vardo(n):
     for rx, c in VARDAI:
         if re.search(rx, v):
             return c
+    # „Tamsiai mėlyna (sapphire)“, „Mėlyna (cobalt)“: lietuviškas vardas prieš skliaustus
+    pr = re.split(r'\s*\(', v)[0].strip()
+    if pr and pr != v:
+        for rx, c in VARDAI:
+            if re.search(rx, pr):
+                return c
     # „Nero (juoda)“, „Blu Scuro (tamsiai mėlyna)“: lietuviškas vardas skliaustuose
     sk = re.search(r'\(([^)]+)\)', v)
     if sk:

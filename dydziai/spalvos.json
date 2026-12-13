@@ -120,8 +120,8 @@
 "n": "Cinamon"
 },
 "1122": {
-"c": "#4e4a3f",
-"k": "foto",
+"c": "#2e6b3f",
+"k": "vardas",
 "n": "Žalia (Vert Argile)"
 },
 "1123": {
@@ -130,8 +130,8 @@
 "n": "Rausva (Soft Pink)"
 },
 "1124": {
-"c": "#646071",
-"k": "foto",
+"c": "#9a9a9a",
+"k": "vardas",
 "n": "Pilka (Slate Grey)"
 },
 "1141": {
@@ -422,8 +422,8 @@
 "n": "Ruda"
 },
 "340": {
-"c": "#362e2d",
-"k": "foto",
+"c": "#7a5236",
+"k": "vardas",
 "n": "Moka (ruda)"
 },
 "344": {
@@ -490,8 +490,8 @@
 "n": "Nete (kūno rausva)"
 },
 "461": {
-"c": "#4a4448",
-"k": "foto",
+"c": "#9a9a9a",
+"k": "vardas",
 "n": "Pilka (winter grey)"
 },
 "462": {
@@ -910,13 +910,13 @@
 "n": "Racing Green"
 },
 "976": {
-"c": "#21223a",
-"k": "foto",
+"c": "#1f2a44",
+"k": "vardas",
 "n": "Tamsiai mėlyna (Ultramarine)"
 },
 "983": {
-"c": "#0c0d29",
-"k": "foto",
+"c": "#1f2a44",
+"k": "vardas",
 "n": "Tamsiai mėlyna (sapphire)"
 },
 "984": {
@@ -2536,20 +2536,20 @@
 },
 "p20980": {
 "a": "x",
-"c": "#a98934",
-"k": "foto",
+"c": "#2e6b3f",
+"k": "vardas",
 "n": "Žalia (Golden fern)"
 },
 "p20982": {
 "a": "x",
-"c": "#f8d2d2",
-"k": "foto",
+"c": "#e8a3b8",
+"k": "vardas",
 "n": "Rožinė (Bonbon pink)"
 },
 "p20990": {
 "a": "x",
-"c": "#8f7c47",
-"k": "foto",
+"c": "#2e6b3f",
+"k": "vardas",
 "n": "Žalia (Golden fern)"
 },
 "p21004": {
@@ -2759,20 +2759,20 @@
 },
 "p35697": {
 "a": "x",
-"c": "#e6cabe",
-"k": "foto",
+"c": "#e8a3b8",
+"k": "vardas",
 "n": "Rožinė (Pearly Pink)"
 },
 "p35698": {
 "a": "x",
-"c": "#80472c",
-"k": "foto",
+"c": "#e8a3b8",
+"k": "vardas",
 "n": "Rožinė (Pearly Pink)"
 },
 "p35699": {
 "a": "x",
-"c": "#f5dbd1",
-"k": "foto",
+"c": "#e8a3b8",
+"k": "vardas",
 "n": "Rožinė (Pearly Pink)"
 },
 "p35700": {
@@ -2861,20 +2861,20 @@
 },
 "p35752": {
 "a": "x",
-"c": "#3e5fc9",
-"k": "foto",
+"c": "#2f5da8",
+"k": "vardas",
 "n": "Mėlyna (Electric Blue)"
 },
 "p35753": {
 "a": "x",
-"c": "#1d3385",
-"k": "foto",
+"c": "#2f5da8",
+"k": "vardas",
 "n": "Mėlyna (Electric Blue)"
 },
 "p35754": {
 "a": "x",
-"c": "#163692",
-"k": "foto",
+"c": "#2f5da8",
+"k": "vardas",
 "n": "Mėlyna (Electric Blue)"
 },
 "p35759": {
@@ -2909,26 +2909,26 @@
 },
 "p35798": {
 "a": "x",
-"c": "#4d8a94",
-"k": "foto",
+"c": "#2e6b3f",
+"k": "vardas",
 "n": "Žalia (Teal Dream)"
 },
 "p35799": {
 "a": "x",
-"c": "#eb959b",
-"k": "foto",
+"c": "#e8a3b8",
+"k": "vardas",
 "n": "Rožinė (Pink Nectar)"
 },
 "p35800": {
 "a": "x",
-"c": "#9aaa9c",
-"k": "foto",
+"c": "#2e6b3f",
+"k": "vardas",
 "n": "Žalia (Teal Dream)"
 },
 "p35801": {
 "a": "x",
-"c": "#627f79",
-"k": "foto",
+"c": "#2e6b3f",
+"k": "vardas",
 "n": "Žalia (Teal Dream)"
 },
 "p35802": {
@@ -2963,14 +2963,14 @@
 },
 "p35808": {
 "a": "x",
-"c": "#2b63ac",
-"k": "foto",
+"c": "#1f2a44",
+"k": "vardas",
 "n": "Tamsiai mėlyna (sapphire)"
 },
 "p35809": {
 "a": "x",
-"c": "#bb7a4a",
-"k": "foto",
+"c": "#1f2a44",
+"k": "vardas",
 "n": "Tamsiai mėlyna (sapphire)"
 },
 "p35810": {

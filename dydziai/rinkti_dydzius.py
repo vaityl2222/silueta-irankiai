@@ -121,6 +121,12 @@ def analizuoti(h, zem):
             og = re.search(r'<meta property="og:image" content="([^"]+)"', h)
             spalvos = [('p' + pid, ' / '.join(vardai_sp), og.group(1) if og else None, 'x')]
             spalvos_yra = ['p' + pid] if instock else []
+        else:
+            # nei variantų, nei savybės „Spalva“ (dažniausiai raštai): fragmentas iš pagrindinės nuotraukos (Vaiva 2026-12-12)
+            og = re.search(r'<meta property="og:image" content="([^"]+)"', h)
+            if og:
+                spalvos = [('p' + pid, 'Iš nuotraukos', og.group(1), 'r')]
+                spalvos_yra = ['p' + pid] if instock else []
     dyd = []                                   # (attr, value id, pavadinimas)
     for sm in re.finditer(r'<select[^>]*id="option_name-(\d+)"[^>]*>(.*?)</select>', h, re.S):
         if sm.group(1) not in DYDZIO_ATTR:
@@ -203,6 +209,12 @@ def spalvu_irasas(a, lentele):
     if not spalvos:
         return None
     for v, n, f, attr in spalvos:
+        if v not in lentele and attr == 'r':
+            c = spalvu_kodai.is_nuotraukos(f, nuoga=True)
+            lentele[v] = {'n': n, 'i': f, 'k': 'foto', 'a': 'x'}
+            if c:
+                lentele[v]['c'] = c
+            continue
         if v not in lentele:
             p = spalvu_kodai.pasiulyti(n, f)
             if p:

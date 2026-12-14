@@ -269,6 +269,32 @@ def papildyti_numerius(pid, h):
     return nauji
 
 
+GRISO_IMG = os.path.join(os.path.dirname(AUKSTAS), 'griso', 'img')
+
+
+def papildyti_vaizdus(pid, h):
+    """Nr. 17: spalvų langelių nuotraukos (reikšmė -> paveikslėlis). Kaupiam: kai spalva išparduodama,
+    puslapyje jos nebelieka, o perbrauktam langeliui nuotrauka vis tiek reikalinga."""
+    rado = {}
+    for m in re.finditer(r'<a\s[^>]*class="value_image"[^>]*>', h):
+        t = m.group(0)
+        v = re.search(r'data-value_id="(\d+)"', t)
+        u = re.search(r"background-image:\s*url\('([^']+)'\)", t)
+        if v and u:
+            rado[v.group(1)] = u.group(1)
+    if not rado:
+        return 0
+    kelias = os.path.join(GRISO_IMG, pid + '.json')
+    sena = json.load(open(kelias, encoding='utf-8')) if os.path.exists(kelias) else {}
+    nauja = dict(sena)
+    nauja.update(rado)
+    if nauja == sena:
+        return 0
+    os.makedirs(GRISO_IMG, exist_ok=True)
+    json.dump(nauja, open(kelias, 'w', encoding='utf-8'), separators=(',', ':'), sort_keys=True)
+    return 1
+
+
 def main():
     sl_kelias = os.path.join(AUKSTAS, 'spalvos.json')
     spalvu_lentele = json.load(open(sl_kelias, encoding='utf-8')) if os.path.exists(sl_kelias) else {}
@@ -294,6 +320,10 @@ def main():
         if a is not None and not bandymas:
             try:
                 nauju_numeriu += papildyti_numerius(a['pid'], h)
+            except Exception:
+                pass
+            try:
+                papildyti_vaizdus(a['pid'], h)
             except Exception:
                 pass
         if a is None:

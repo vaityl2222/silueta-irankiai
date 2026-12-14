@@ -3,6 +3,7 @@ name: Dydžiai kortelėms (kas naktį)
 on:
   schedule:
     - cron: '17 0 * * *'   # 00:17 UTC = 02:17 Vilniuje žiemą; ne :00/:30 - GitHub tada vėluoja valandomis
+    - cron: '43 5 * * *'   # atsarginis 07:43: dirba tik jei per 8 val. robotas nieko neįrašė (GitHub kartais praleidžia)
   workflow_dispatch: {}
 
 permissions:
@@ -13,7 +14,28 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  tikrinti:
+    runs-on: ubuntu-latest
+    outputs:
+      reikia: ${{ steps.t.outputs.reikia }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 50
+      - id: t
+        run: |
+          reikia=1
+          if [ "${{ github.event.schedule }}" = "43 5 * * *" ]; then
+            kada=$(git log -1 --author=dydziai-robotas --format=%ct || echo 0)
+            pries=$(( ( $(date +%s) - ${kada:-0} ) / 3600 ))
+            echo "paskutinis roboto įrašas prieš $pries val."
+            if [ "$pries" -lt 8 ]; then reikia=0; echo "Naktinis jau pavyko - atsarginio nereikia"; fi
+          fi
+          echo "reikia=$reikia" >> "$GITHUB_OUTPUT"
+
   rinkti:
+    needs: tikrinti
+    if: needs.tikrinti.outputs.reikia == '1'
     runs-on: ubuntu-latest
     timeout-minutes: 300   # perėjimas ~2 val.; pirmą kartą su naujomis nuotraukomis ilgiau
     steps:

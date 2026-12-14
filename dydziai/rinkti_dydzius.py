@@ -225,6 +225,50 @@ def spalvu_irasas(a, lentele):
     return sar or None
 
 
+GRISO = os.path.join(os.path.dirname(AUKSTAS), 'griso', 'v')
+
+
+def papildyti_numerius(pid, h):
+    """Nr. 17: turimų variantų numeriai (option_id) - kad išparduoti vėliau turėtų „Pranešti man“.
+    Raktas: 'attr:val,attr:val' (pagal attr didėjančiai). Klausiam tik naujų - jų kas naktį mažai."""
+    poros = []
+    for blk in re.findall(r'<script type="application/ld\+json">(.*?)</script>', h, re.S):
+        try:
+            d = json.loads(blk)
+        except Exception:
+            continue
+        for it in (d.get('@graph', [d]) if isinstance(d, dict) else d):
+            if isinstance(it, dict) and it.get('@type') == 'Product':
+                o = it.get('offers') or {}
+                if str(o.get('availability', '')).endswith('InStock'):
+                    pp = re.findall(r'select%5B(\d+)%5D=(\d+)', o.get('url', ''))
+                    if pp:
+                        poros.append(pp)
+    if not poros:
+        return 0
+    kelias = os.path.join(GRISO, pid + '.json')
+    v = json.load(open(kelias, encoding='utf-8')) if os.path.exists(kelias) else {}
+    nauji = 0
+    for pp in poros:
+        rk = ','.join(a + ':' + b for a, b in sorted(pp, key=lambda x: int(x[0])))
+        if rk in v:
+            continue
+        r = uzklausa('https://www.silueta.lt/options/filter',
+                     {'good_id': pid, 'name_id': pp[-1][0], 'index': len(pp), 'value_id[]': [b for a, b in pp]})
+        time.sleep(PAUZE)
+        try:
+            ch = json.loads(r).get('chosen_option') or []
+        except Exception:
+            ch = []
+        if ch:
+            v[rk] = int(ch[0])
+            nauji += 1
+    if nauji:
+        os.makedirs(GRISO, exist_ok=True)
+        json.dump(v, open(kelias, 'w', encoding='utf-8'), separators=(',', ':'), sort_keys=True)
+    return nauji
+
+
 def main():
     sl_kelias = os.path.join(AUKSTAS, 'spalvos.json')
     spalvu_lentele = json.load(open(sl_kelias, encoding='utf-8')) if os.path.exists(sl_kelias) else {}
@@ -239,6 +283,7 @@ def main():
         xml = uzklausa('https://www.silueta.lt/products.xml?locale=LT&offset=0&limit=5000') or ''
         urls = re.findall(r'<loc>([^<]+)</loc>', xml)
     rez, klaidos, nezinomi = {}, 0, set()
+    nauju_numeriu = 0
     pradzia = time.time()
     for nr, u in enumerate(urls, 1):
         if not bandymas and nr % 100 == 0:
@@ -246,6 +291,11 @@ def main():
         h = uzklausa(u)
         a = analizuoti(h, zem) if h else None
         time.sleep(PAUZE)
+        if a is not None and not bandymas:
+            try:
+                nauju_numeriu += papildyti_numerius(a['pid'], h)
+            except Exception:
+                pass
         if a is None:
             klaidos += 1
             continue
@@ -277,7 +327,8 @@ def main():
         json.dump(rez, open(os.path.join(AUKSTAS, 'dydziai.json'), 'w', encoding='utf-8'),
                   ensure_ascii=False, separators=(',', ':'))
         json.dump(istorija, open(ist_kelias, 'w', encoding='utf-8'), ensure_ascii=False)
-    print(f'prekių: {len(urls)}, su dydžiais: {len(rez)}, klaidų: {klaidos}, nežinomų reikšmių: {len(nezinomi)}')
+    print(f'prekių: {len(urls)}, su dydžiais: {len(rez)}, klaidų: {klaidos}, nežinomų reikšmių: {len(nezinomi)}, '
+          f'naujų variantų numerių: {nauju_numeriu}')
 
 
 if __name__ == '__main__':

@@ -2,9 +2,12 @@ name: Dydžiai kortelėms (kas naktį)
 
 on:
   schedule:
-    - cron: '17 0 * * *'   # 00:17 UTC = 02:17 Vilniuje žiemą; ne :00/:30 - GitHub tada vėluoja valandomis
-    - cron: '43 5 * * *'   # atsarginis 07:43: dirba tik jei per 8 val. robotas nieko neįrašė (GitHub kartais praleidžia)
-  workflow_dispatch: {}
+    # Pagrindinis paleidimas - išorinis laikmatis cron-job.org (02:00 Vilniuje, workflow_dispatch),
+    # nes GitHub suplanuotus paleidimus vėlina valandomis arba praleidžia (2026-12-15 praleido abu).
+    # Šie du - tik atsarginiai: dirba, jei per 8 val. robotas nieko neįrašė.
+    - cron: '17 0 * * *'
+    - cron: '43 5 * * *'
+  workflow_dispatch: {}   # išorinis laikmatis ir rankinis paleidimas - dirba visada
 
 permissions:
   contents: write
@@ -25,7 +28,7 @@ jobs:
       - id: t
         run: |
           reikia=1
-          if [ "${{ github.event.schedule }}" = "43 5 * * *" ]; then
+          if [ "${{ github.event_name }}" = "schedule" ]; then
             kada=$(git log -1 --author=dydziai-robotas --format=%ct || echo 0)
             pries=$(( ( $(date +%s) - ${kada:-0} ) / 3600 ))
             echo "paskutinis roboto įrašas prieš $pries val."

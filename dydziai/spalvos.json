@@ -1173,7 +1173,7 @@
 "n": "Tamsaus vyno (dark wine)"
 },
 "p17841": {
-"a": "x",
+"a": "r",
 "c": "#b37054",
 "i": "https://www.silueta.lt/images/uploader/ro/rosa-faia-mimi-maudymosi-kostiumelio-kelnaites-8811-1-1.jpg",
 "k": "foto",
@@ -7412,6 +7412,18 @@
 "k": "foto",
 "n": "Iš nuotraukos"
 },
+"p48318": {
+"a": "x",
+"c": "#6b3f8f",
+"k": "vardas",
+"n": "Violetinė"
+},
+"p48319": {
+"a": "x",
+"c": "#6b3f8f",
+"k": "vardas",
+"n": "Violetinė"
+},
 "p5570": {
 "a": "r",
 "c": "#1e171d",
@@ -7471,7 +7483,7 @@
 "n": "Iš nuotraukos"
 },
 "p8899": {
-"a": "x",
+"a": "r",
 "c": "#62402c",
 "i": "https://www.silueta.lt/images/uploader/ap/apsaugine-veido-kauke-sirdeles-balta-1.jpg",
 "k": "foto",

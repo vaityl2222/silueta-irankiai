@@ -7424,6 +7424,79 @@
 "k": "vardas",
 "n": "Violetinė"
 },
+"p48323": {
+"a": "x",
+"c": "#4b3020",
+"k": "vardas",
+"n": "Tamsiai ruda"
+},
+"p48324": {
+"a": "x",
+"c": [
+"#1c1c1c",
+"#ffffff"
+],
+"k": "vardas",
+"n": "Juoda / balta"
+},
+"p48325": {
+"a": "x",
+"c": "#5496a7",
+"k": "foto",
+"n": "Turkio"
+},
+"p48326": {
+"a": "x",
+"c": "#2f5da8",
+"k": "vardas",
+"n": "Mėlyna"
+},
+"p48327": {
+"a": "x",
+"c": "#1f2a44",
+"k": "vardas",
+"n": "Tamsiai mėlyna"
+},
+"p48328": {
+"a": "x",
+"c": "#181412",
+"i": "https://www.silueta.lt/images/uploader/an/anita-care-vera-formuojantis-vientisas-maudymosi-kostiumelis-deep-brown.jpg",
+"k": "foto",
+"n": "Juoda raštuota"
+},
+"p48329": {
+"a": "x",
+"c": "#191611",
+"i": "https://www.silueta.lt/images/uploader/an/anita-sabina-formuojantis-vientisas-maudymosi-kostiumelis-deep-brown-5.jpg",
+"k": "foto",
+"n": "Juoda raštuota"
+},
+"p48330": {
+"a": "x",
+"c": "#827b76",
+"i": "https://www.silueta.lt/images/uploader/ro/rosa-faia-manihi-papludimio-tunika-black.jpg",
+"k": "foto",
+"n": "Juoda raštuota"
+},
+"p48331": {
+"a": "x",
+"c": "#82726d",
+"i": "https://www.silueta.lt/images/uploader/an/anita-luella-formuojantis-vientisas-maudymosi-kostiumelis-blue-moon.jpg",
+"k": "foto",
+"n": "Juoda raštuota"
+},
+"p48332": {
+"a": "x",
+"c": "#1f2a44",
+"k": "vardas",
+"n": "Tamsiai mėlyna"
+},
+"p48333": {
+"a": "x",
+"c": "#1f2a44",
+"k": "vardas",
+"n": "Tamsiai mėlyna"
+},
 "p5570": {
 "a": "r",
 "c": "#1e171d",

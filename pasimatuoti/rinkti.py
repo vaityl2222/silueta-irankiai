@@ -3,6 +3,7 @@
 Bloką gauna VISOS prekės, priskirtos liemenėlių, maudymosi kostiumėlių ar formuojančio trikotažo
 kategorijoms (bet kuriai, ne tik pagrindinei). Išimtys: paplūdimio prekės, vaikiški maudymukai,
 Rodasoleil chalatai / kelnės / skarelės / vaikams / vyrams.
+Pagal pavadinimą (Vaiva 2026-12-24): visos vyriškos prekės ir visos SOLIDEA (jos nematuojamos).
 
 Surenka prekių numerius (data-pid) iš kategorijų sąrašų su puslapiavimu -> prekes.json
 Paleidimas: python rinkti.py
@@ -37,6 +38,9 @@ NETINKA = [
     'maudymosi-kostiumeliai/ismanus-maudymosi-kostiumeliai/rodasoleil-vaikams',
     'maudymosi-kostiumeliai/ismanus-maudymosi-kostiumeliai/rodasoleil-vyrams',
 ]
+
+# Pagal prekės pavadinimą - kad ir naujos tokios prekės bloko negautų
+NETINKA_PAVADINIMAS = re.compile(r'solidea|vyrišk|vyrisk|vyrams', re.I)
 
 
 def gauti(url, kartai=4):
@@ -97,7 +101,9 @@ def main():
     # Vaivos rankiniai nuėmimai (prekių numeriai), jei ji pasakė, kam bloko nereikia
     nuimti_kelias = os.path.join(AUKSTAS, 'nuimti.json')
     nuimti = set(json.load(open(nuimti_kelias, encoding='utf-8'))) if os.path.exists(nuimti_kelias) else set()
-    galutinis = sorted(tinka - netinka - nuimti, key=int)
+    pagal_pav = {p for p in tinka if NETINKA_PAVADINIMAS.search(VARDAI.get(p, ('', ''))[0])}
+    ataskaita['- pagal pavadinimą (SOLIDEA, vyriškos)'] = len(pagal_pav)
+    galutinis = sorted(tinka - netinka - nuimti - pagal_pav, key=int)
     perziura = [{'pid': p, 'kategorija': KAT.get(p, ''), 'pavadinimas': VARDAI.get(p, ('', ''))[0],
                  'nuoroda': VARDAI.get(p, ('', ''))[1]} for p in galutinis]
     json.dump(perziura, open(os.path.join(AUKSTAS, 'perziura.json'), 'w', encoding='utf-8'),

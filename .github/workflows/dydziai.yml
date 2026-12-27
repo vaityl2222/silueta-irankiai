@@ -65,11 +65,19 @@ jobs:
           n=$(python -c "import json;print(len(json.load(open('dydziai.json',encoding='utf-8'))))")
           echo "prekių su dydžiais: $n"
           if [ "$n" -lt 500 ]; then echo "Per mažai prekių - neišsaugau"; git checkout -- . ; exit 1; fi
+      - name: Paieška pagal dydį - kategorijų sąrašas (Nr. 5)
+        continue-on-error: true   # jei nepavyksta, lieka vakarykštis failas; dydžiai kortelėms išsaugomi vis tiek
+        working-directory: paieska
+        run: |
+          python -X utf8 rinkti.py || { git checkout -- dydziai.json 2>/dev/null; exit 1; }
+          n=$(python -c "import json;print(len(json.load(open('dydziai.json',encoding='utf-8'))['d']))")
+          echo "dydžių raktų: $n"
+          if [ "$n" -lt 100 ]; then echo "Per mažai - paliekam vakarykštį"; git checkout -- dydziai.json 2>/dev/null; exit 1; fi
       - name: Išsaugoti
         run: |
           git config user.name "dydziai-robotas"
           git config user.email "actions@users.noreply.github.com"
-          git add dydziai/dydziai.json dydziai/istorija.json dydziai/zemelapis.json dydziai/spalvos.json griso/ pasimatuoti/prekes.json pasimatuoti/perziura.json
+          git add dydziai/dydziai.json dydziai/istorija.json dydziai/zemelapis.json dydziai/spalvos.json griso/ pasimatuoti/prekes.json pasimatuoti/perziura.json paieska/turimi.json paieska/dydziai.json
           git diff --cached --quiet && exit 0
           git commit -m "Dydžiai, spalvos ir variantų numeriai: naktinis atnaujinimas"
           # jei kas nors įrašė per tą laiką - pasiimam ir paliekam šios nakties duomenis

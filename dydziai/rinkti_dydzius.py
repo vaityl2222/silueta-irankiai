@@ -159,7 +159,9 @@ def analizuoti(h, zem):
         pass
     visi = list(dict.fromkeys([n for a, v, n in dyd] + sorted(isp)))
     turimi = [n for n in visi if n in yra]
-    return {'pid': pid, 'visi': visi, 'turimi': turimi, 'nezinomi': sorted(nezinomi),
+    # Nr. 5 paieška pagal dydį: turimų dydžių reikšmių numeriai (tie patys, kaip kategorijų filtre)
+    turimi_id = sorted({v for a, v, n in dyd if n in yra}, key=int)
+    return {'pid': pid, 'visi': visi, 'turimi': turimi, 'turimi_id': turimi_id, 'nezinomi': sorted(nezinomi),
             'spalvos': spalvos, 'spalvos_yra': spalvos_yra}
 
 
@@ -309,6 +311,7 @@ def main():
         xml = uzklausa('https://www.silueta.lt/products.xml?locale=LT&offset=0&limit=5000') or ''
         urls = re.findall(r'<loc>([^<]+)</loc>', xml)
     rez, klaidos, nezinomi = {}, 0, set()
+    turimi_id = {}                              # Nr. 5: prekė -> turimų dydžių reikšmių numeriai
     nauju_numeriu = 0
     pradzia = time.time()
     for nr, u in enumerate(urls, 1):
@@ -335,6 +338,8 @@ def main():
                 rez[a['pid']] = {'s': sp}
             continue
         nezinomi |= set(a['nezinomi'])
+        if a.get('turimi_id'):
+            turimi_id[a['pid']] = [int(x) for x in a['turimi_id']]
         visi = rikiuoti(list(dict.fromkeys(istorija.get(a['pid'], []) + a['visi'])), zem_tvarka)
         istorija[a['pid']] = visi
         turimi = [n for n in visi if n in set(a['turimi'])]
@@ -357,6 +362,8 @@ def main():
         json.dump(rez, open(os.path.join(AUKSTAS, 'dydziai.json'), 'w', encoding='utf-8'),
                   ensure_ascii=False, separators=(',', ':'))
         json.dump(istorija, open(ist_kelias, 'w', encoding='utf-8'), ensure_ascii=False)
+        json.dump(turimi_id, open(os.path.join(os.path.dirname(AUKSTAS), 'paieska', 'turimi.json'), 'w',
+                                  encoding='utf-8'), separators=(',', ':'), sort_keys=True)
     print(f'prekių: {len(urls)}, su dydžiais: {len(rez)}, klaidų: {klaidos}, nežinomų reikšmių: {len(nezinomi)}, '
           f'naujų variantų numerių: {nauju_numeriu}')
 

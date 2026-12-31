@@ -145,7 +145,12 @@ def analizuoti(h, zem):
     r = uzklausa('https://www.silueta.lt/options/filter',
                  {'good_id': pid, 'name_id': attr, 'index': 1, 'value_id[]': [v0]})
     try:
+        # EviShop čia grąžina ir NEPUBLIKUOTUS variantus - jų griso/v nėra, tokių dydžių neberodom (2026-12-31)
+        kel = os.path.join(GRISO, pid + '.json')
+        zinomi = {frozenset(p.split(':')[1] for p in k.split(',')) for k in json.load(open(kel, encoding='utf-8'))} if os.path.exists(kel) else set()
         for komb in json.loads(r).get('out_of_stock_combinations', []):
+            if zinomi and frozenset(map(str, komb)) not in zinomi:
+                continue
             for vid in komb:
                 vid = str(vid)
                 if vid in vardai:

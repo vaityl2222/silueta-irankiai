@@ -18,7 +18,7 @@
 .darbas{max-width:620px;margin:0 auto;padding:30px 20px 64px}
 
 /* kalbu perjungiklis */
-.kalbos{display:flex;gap:6px;margin-bottom:26px}
+.kalbos{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:26px}
 .kalbos button{
   font:inherit;font-size:.85rem;font-weight:700;letter-spacing:.04em;cursor:pointer;
   padding:7px 13px;border-radius:var(--r);border:1.5px solid var(--konturas);
@@ -74,6 +74,8 @@
 .bloke h2{font-size:1.1rem;margin-bottom:8px}
 .bloke p{font-size:.97rem}
 .bloke p a{color:inherit;text-decoration:underline;text-decoration-color:var(--oranzine);text-underline-offset:3px;font-weight:600}
+.bloke .patikra{margin:8px 0 0;padding-left:20px;font-size:.97rem}
+.bloke .patikra li{margin-bottom:6px}
 .bloke .antrinis-cta{
   display:inline-block;margin-top:14px;text-decoration:none;font-weight:700;font-size:.95rem;
   color:var(--ruda);border-bottom:2px solid var(--oranzine);padding-bottom:2px;
@@ -163,10 +165,12 @@
 
 <script>
 /* =========================================================================
-   Liemenėlės dydžio skaičiuoklė, LT / EN / RU
+   Liemenėlės dydžio skaičiuoklė, LT / EN / RU / LV / EE
    Metodika iš silueta.lt straipsnio /kaip-issirinkti-liemeneles-dydi
    Dydžių filtro ID (attr[158][]) vienodi visomis kalbomis, tad lentelė viena.
-   Kalba imama iš adreso: ?k=lt | ?k=en | ?k=ru
+   Kalba imama iš adreso: ?k=lt | ?k=en | ?k=ru | ?k=lv | ?k=ee
+   LT kviečia į parduotuvę, kitos kalbos vietoj to rodo, kaip pasitikrinti
+   matuojantis (patikraH2, patikraPunktai) - Vaivos sprendimas 2027-01-02
    ========================================================================= */
 
 /* --- EU kaušelių skalė. Riba priklauso DIDESNIAM kaušeliui:
@@ -216,20 +220,25 @@ const FILTRAS = {
 "115A":615,"115B":616,"115C":617,"115D":618,"115E":619,"115F":620
 };
 
-/* Kategorijos ir registracijos adresai pagal kalbą (patikrinti 2026-10-05) */
+/* Kategorijos ir registracijos adresai pagal kalbą (patikrinti 2027-01-02).
+   registracija ir kontaktai - tik LT, straipsnis - kitoms kalboms */
 const NUORODOS = {
   lt: { kategorija:'https://www.silueta.lt/apatinis-trikotazas/liemeneles',
         registracija:'https://www.silueta.lt/registruokites-individualiai-konsultacijai-2',
         kontaktai:'https://www.silueta.lt/kontaktai',
         sveta:'https://www.silueta.lt' },
   en: { kategorija:'https://www.silueta.lt/en/underwear/bras',
-        registracija:'https://www.silueta.lt/en/register-for-an-individual-bra-fitting-consultation',
-        kontaktai:'https://www.silueta.lt/en/about-us-2/contacts',
+        straipsnis:'https://www.silueta.lt/en/how-to-choose-a-bra-size',
         sveta:'https://www.silueta.lt/en' },
   ru: { kategorija:'https://www.silueta.lt/ru/nizhnee-bele/bjustgaltery',
-        registracija:'https://www.silueta.lt/ru/zapisyvajtes-na-bra-fitting',
-        kontaktai:'https://www.silueta.lt/ru/o-kompanii-2/kontakty',
-        sveta:'https://www.silueta.lt/ru' }
+        straipsnis:'https://www.silueta.lt/ru/how-to-choose-a-bra-size',
+        sveta:'https://www.silueta.lt/ru' },
+  lv: { kategorija:'https://www.silueta.lt/lv/apaksvela/krusturi',
+        straipsnis:'https://www.silueta.lt/lv/how-to-choose-a-bra-size',
+        sveta:'https://www.silueta.lt/lv' },
+  ee: { kategorija:'https://www.silueta.lt/ee/aluspesu/rinnahoidjad',
+        straipsnis:'https://www.silueta.lt/ee/how-to-choose-a-bra-size',
+        sveta:'https://www.silueta.lt/ee' }
 };
 
 const TEKSTAI = {
@@ -301,23 +310,27 @@ en: {
   retasDydis:'<strong>This size is uncommon.</strong> If the result surprised you, check your measurements: measure without any top clothing and run the tape across the fullest part of the bust.',
   rezSmulkiau:'Sizes vary between brands and between models. A size that is right on paper does not mean every bra in that size will fit: cup shape and depth, wire width and the whole construction matter just as much.',
   ctaPrekes:function(d){ return 'See bras in size ' + d; },
-  nerastaDydzio:'The choice in this size may be limited in our online shop right now. Visit the SILUETA store and we will help you check the size and find suitable models.',
+  nerastaDydzio:'The choice in this size may be limited in our online shop right now. It is also worth looking at the neighbouring sizes.',
   seseriniaiPradzia:'Depending on the model, a neighbouring, so-called sister size may also fit. In some models it is worth trying ',
   seseriniaiArba:' or ',
-  kvietimasH2:'Not sure about the size?',
-  kvietimasFraze:'SILUETA store in Vilnius',
-  nepavykoFraze:'SILUETA store',
-  kvietimasP:'Visit the SILUETA store in Vilnius. We will help you check the size and choose models that suit your breast shape. We carry one of the widest size ranges available: across brands, cups go up to P.',
-  registracijaP:'If you want to save time, have more individual attention or a particular consultant, you can book a time in advance.',
-  registracijaCta:'Book a fitting',
+  patikraH2:'How to check the size when trying on',
+  patikraIvadas:'The calculated size is a guide, not a final answer. Put the bra on and check:',
+  patikraPunktai:[
+    'The band sits firmly but comfortably, runs horizontally across the back and does not ride up. If it rides up, try a smaller band and a larger cup.',
+    'The breasts sit fully inside the cups, without spilling over. If they spill over, try a larger cup. If the fabric wrinkles, try a smaller cup or a different cup shape.',
+    'The wires encircle the breast tissue and do not rest on it or dig in.',
+    'The straps do not dig in or slide off. The main support should come from the band, not the straps.'
+  ],
+  patikraCta:'More about choosing a size',
   nepavykoAntraste:'Based on the measurements you entered, this calculator cannot reliably suggest an approximate size.',
   nepavykoNuoKur:'This does not mean there is no bra that fits you.',
   nepavykoSmulkiau:'SILUETA carries a very wide range of bra sizes: across brands you will find cups up to P.',
-  nepavykoKvietimas:'Visit the SILUETA store and we will help you determine the right size and find models.',
+  nepavykoPatikra:'Please measure once more: without any top clothing, standing straight, with the tape parallel to the floor. If you already have a bra that fits well, you can also start from its size.',
+  nepavykoCta:'See all bras',
   isNaujo:'Start again',
   islygaStiprus:'Please note:',
   islyga:' the size given by this calculator is approximate and is meant to help you choose a starting point for fitting. Sizes and construction vary between brands, collections and models. Even the right size does not guarantee that a particular bra will suit your breast shape.',
-  porasteSmulkiau:'Method taken from the article „How to choose a bra size“ on silueta.lt'
+  porasteSmulkiau:'Method taken from the article “How to choose a bra size” on silueta.lt'
 },
 ru: {
   html:'ru', pavadinimas:'Калькулятор размера бюстгальтера | Silueta',
@@ -344,23 +357,121 @@ ru: {
   retasDydis:'<strong>Такой размер встречается редко.</strong> Если результат удивил, проверьте измерения: мерить нужно без верхней одежды, а ленту вести по самой выступающей точке груди.',
   rezSmulkiau:'Размеры у разных производителей и моделей могут немного отличаться. К тому же подходящий размер ещё не значит, что подойдёт любой бюстгальтер этого размера: важны форма и глубина чашки, ширина косточек и вся конструкция.',
   ctaPrekes:function(d){ return 'Посмотреть бюстгальтеры размера ' + d; },
-  nerastaDydzio:'Сейчас выбор в этом размере в интернет-магазине может быть ограничен. Загляните в магазин SILUETA: поможем проверить размер и подобрать модели.',
+  nerastaDydzio:'Сейчас выбор в этом размере в интернет-магазине может быть ограничен. Посмотрите также соседние размеры.',
   seseriniaiPradzia:'В зависимости от модели может подойти и соседний, так называемый сестринский размер. В некоторых моделях стоит примерить также ',
   seseriniaiArba:' или ',
-  kvietimasH2:'Не уверены в размере?',
-  kvietimasFraze:'магазин SILUETA в Вильнюсе',
-  nepavykoFraze:'магазин SILUETA',
-  kvietimasP:'Загляните в магазин SILUETA в Вильнюсе. Поможем проверить размер и подобрать модели, подходящие форме вашей груди. У нас один из самых широких выборов размеров: в ассортименте разных производителей чашки доходят до P.',
-  registracijaP:'Если хотите сэкономить время, получить больше внимания или попасть к конкретному консультанту, можно записаться заранее.',
-  registracijaCta:'Записаться на консультацию',
+  patikraH2:'Как проверить размер при примерке',
+  patikraIvadas:'Рассчитанный размер служит ориентиром, а не окончательным ответом. Наденьте бюстгальтер и проверьте:',
+  patikraPunktai:[
+    'Пояс прилегает плотно, но удобно, идёт по спине горизонтально и не задирается. Если задирается, попробуйте меньший обхват и чашку побольше.',
+    'Грудь полностью помещается в чашки и не выступает через край. Если выступает, попробуйте чашку больше. Если ткань морщит, попробуйте чашку меньше или другой формы.',
+    'Косточки обхватывают ткань груди, не лежат на ней и не давят.',
+    'Бретели не врезаются и не спадают. Основную поддержку должен давать пояс, а не бретели.'
+  ],
+  patikraCta:'Подробнее о выборе размера',
   nepavykoAntraste:'По введённым измерениям этот калькулятор не может достаточно надёжно определить ориентировочный размер.',
   nepavykoNuoKur:'Это не значит, что подходящего бюстгальтера для вас нет.',
   nepavykoSmulkiau:'В SILUETA очень широкий выбор размеров: в ассортименте разных производителей есть чашки до P.',
-  nepavykoKvietimas:'Загляните в магазин SILUETA: поможем определить подходящий размер и подобрать модели.',
+  nepavykoPatikra:'Измерьте ещё раз: без верхней одежды, стоя прямо, лента параллельно полу. Если у вас уже есть хорошо сидящий бюстгальтер, можно начать и с его размера.',
+  nepavykoCta:'Посмотреть все бюстгальтеры',
   isNaujo:'Начать заново',
   islygaStiprus:'Важно:',
   islyga:' размер, который показывает калькулятор, является ориентировочным и нужен для того, чтобы выбрать размер, с которого стоит начать примерку. Размеры и конструкция у разных производителей, коллекций и моделей могут отличаться. Даже подходящий размер не означает, что конкретная модель подойдёт форме вашей груди.',
   porasteSmulkiau:'Методика из статьи «Как подобрать размер бюстгальтера» на silueta.lt'
+},
+lv: {
+  html:'lv', pavadinimas:'Krūštura izmēra kalkulators | Silueta',
+  meta:'Ievadiet divus mērījumus un uzziniet aptuveno krūštura izmēru, ar kuru sākt pielaikošanu.',
+  h1:'Krūštura izmēra kalkulators',
+  santrauka:'Pēc diviem mērījumiem aprēķināsim aptuveno izmēru, ar kuru ieteicams sākt pielaikošanu.',
+  poLabel:'Apkārtmērs zem krūtīm, cm',
+  poKaip:'Mēriet uz kaila ķermeņa, tieši zem krūtīm, pēc pilnīgas izelpas.',
+  po1:'mērlentei cieši jāpieguļ ķermenim',
+  po2:'mērlentei jābūt paralēli grīdai',
+  krLabel:'Krūšu apkārtmērs pilnākajā vietā, cm',
+  krKaip:'Mēriet, valkājot labi piegulošu krūšturi bez polsterējuma. Bez T-krekla, blūzes vai cita apģērba: pieguļošs apģērbs saspiež krūtis, un rezultāts samazinās par vairākiem centimetriem.',
+  kr1:'stāviet taisni, nesakumpstiet',
+  kr2:'mērlenti turiet brīvi, nesaspiediet krūtis',
+  kr3:'mērlentei jābūt paralēli grīdai',
+  krAntras:'Otrs veids: novelciet krūšturi, noliecieties uz priekšu aptuveni 90 grādu leņķī, lai krūtis brīvi nokarātos, un izmēriet pilnākajā vietā. Šeit mērlenti var pievilkt nedaudz ciešāk, tā, kā vēlaties, lai krūšturis jūs atbalstītu. Ja skaitļi atšķiras, ievadiet lielāko vai abu vidējo un pēc tam pielaikojiet abus iegūtos izmērus.',
+  skaiciuoti:'Aprēķināt izmēru',
+  klaidaPoTuscia:'Ievadiet apkārtmēru zem krūtīm.',
+  klaidaKrTuscia:'Ievadiet krūšu apkārtmēru.',
+  klaidaNeSkaicius:'Ievadiet tikai skaitli, piemēram, 76 vai 76,5.',
+  klaidaBendra:'Pārbaudiet ievadītos mērījumus. Krūšu apkārtmēram jābūt lielākam par apkārtmēru zem krūtīm.',
+  rezAntraste:'Pēc jūsu mērījumiem aptuvenais krūštura izmērs ir',
+  rezNuoKur:'Ar šo izmēru iesakām sākt pielaikošanu.',
+  retasDydis:'<strong>Šāds izmērs ir sastopams reti.</strong> Ja rezultāts jūs pārsteidza, pārbaudiet mērījumus: mēriet bez virsdrēbēm un novietojiet mērlenti pāri krūšu pilnākajai vietai.',
+  rezSmulkiau:'Dažādu ražotāju un modeļu izmēri var nedaudz atšķirties. Turklāt piemērots izmērs vēl nenozīmē, ka derēs katrs šī izmēra krūšturis: svarīga ir arī kausiņa forma un dziļums, stīpiņu platums un visa krūštura konstrukcija.',
+  ctaPrekes:function(d){ return 'Skatīt krūšturus izmērā ' + d; },
+  nerastaDydzio:'Šobrīd šī izmēra izvēle interneta veikalā var būt ierobežota. Apskatiet arī blakus izmērus.',
+  seseriniaiPradzia:'Atkarībā no modeļa var derēt arī blakus izmērs, tā sauktais māsas izmērs. Dažiem modeļiem ir vērts pielaikot arī ',
+  seseriniaiArba:' vai ',
+  patikraH2:'Kā pārbaudīt izmēru pielaikojot',
+  patikraIvadas:'Aprēķinātais izmērs ir orientieris, nevis galīgā atbilde. Uzvelciet krūšturi un pārbaudiet:',
+  patikraPunktai:[
+    'Krūštura josta pieguļ cieši, bet ērti, uz muguras atrodas horizontāli un neslīd uz augšu. Ja tā slīd uz augšu, pamēģiniet mazāku apkārtmēru un lielāku kausiņu.',
+    'Krūtis pilnībā ietilpst kausiņos un nespiežas pāri malai. Ja spiežas pāri, pamēģiniet lielāku kausiņu. Ja audums krokojas, pamēģiniet mazāku kausiņu vai citu kausiņa formu.',
+    'Stīpiņas aptver krūts audus, neguļ uz tiem un nespiež.',
+    'Lencītes negriežas ādā un neslīd no pleciem. Galvenais atbalsts jāsniedz krūštura jostai, nevis lencītēm.'
+  ],
+  patikraCta:'Vairāk par izmēra izvēli (angļu valodā)',
+  nepavykoAntraste:'Pēc ievadītajiem mērījumiem šis kalkulators nevar pietiekami droši noteikt aptuveno izmēru.',
+  nepavykoNuoKur:'Tas nenozīmē, ka jums piemērota krūštura nav.',
+  nepavykoSmulkiau:'SILUETA piedāvā ļoti plašu krūšturu izmēru izvēli: dažādu ražotāju sortimentā ir kausiņi līdz P.',
+  nepavykoPatikra:'Izmēriet vēlreiz: bez virsdrēbēm, stāvot taisni, mērlentei esot paralēli grīdai. Ja jums jau ir labi piegulošs krūšturis, varat sākt arī ar tā izmēru.',
+  nepavykoCta:'Skatīt visus krūšturus',
+  isNaujo:'Sākt no jauna',
+  islygaStiprus:'Svarīgi:',
+  islyga:' kalkulatora norādītais izmērs ir aptuvens un palīdz izvēlēties izmēru, ar kuru sākt pielaikošanu. Dažādu ražotāju, kolekciju un modeļu izmēri un konstrukcija var atšķirties. Pat piemērots izmērs nenozīmē, ka konkrētais modelis derēs jūsu krūšu formai.',
+  porasteSmulkiau:'Metode no silueta.lt raksta “How to choose a bra size”'
+},
+ee: {
+  html:'et', pavadinimas:'Rinnahoidja suuruse kalkulaator | Silueta',
+  meta:'Sisestage kaks mõõtu ja saate teada ligikaudse rinnahoidja suuruse, millest proovimist alustada.',
+  h1:'Rinnahoidja suuruse kalkulaator',
+  santrauka:'Kahe mõõdu põhjal arvutame ligikaudse suuruse, millest tasub proovimist alustada.',
+  poLabel:'Rinnaalune ümbermõõt, cm',
+  poKaip:'Mõõtke palja keha pealt, otse rindade alt, pärast täielikku väljahingamist.',
+  po1:'mõõdulint peab olema tihedalt vastu keha',
+  po2:'mõõdulint peab olema põrandaga paralleelne',
+  krLabel:'Rinnaümbermõõt kõige täidlasemast kohast, cm',
+  krKaip:'Mõõtke hästi istuva polsterduseta rinnahoidjaga. Ilma T-särgi, pluusi või muu pealisrõivata: liibuv riie surub rinnad kokku ja tulemus jääb mitu sentimeetrit väiksemaks.',
+  kr1:'seiske sirgelt, ärge hoidke selga küürus',
+  kr2:'hoidke mõõdulinti lõdvalt, ärge suruge rindu kokku',
+  kr3:'mõõdulint peab olema põrandaga paralleelne',
+  krAntras:'Teine võimalus: võtke rinnahoidja ära, kummarduge umbes 90 kraadi ette, et rinnad vabalt alla ripuksid, ja mõõtke kõige täidlasemast kohast. Siin võite mõõdulinti veidi tugevamalt pingutada, just nii, nagu soovite, et rinnahoidja teid toetaks. Kui arvud erinevad, sisestage suurem või mõlema keskmine ja proovige seejärel mõlemat saadud suurust.',
+  skaiciuoti:'Arvuta suurus',
+  klaidaPoTuscia:'Sisestage rinnaalune ümbermõõt.',
+  klaidaKrTuscia:'Sisestage rinnaümbermõõt.',
+  klaidaNeSkaicius:'Sisestage ainult arv, näiteks 76 või 76,5.',
+  klaidaBendra:'Kontrollige sisestatud mõõte. Rinnaümbermõõt peab olema suurem kui rinnaalune ümbermõõt.',
+  rezAntraste:'Teie mõõtude põhjal on ligikaudne rinnahoidja suurus',
+  rezNuoKur:'Sellest suurusest soovitame proovimist alustada.',
+  retasDydis:'<strong>Selline suurus on haruldane.</strong> Kui tulemus üllatas, kontrollige mõõte: mõõtke ilma pealisrõivasteta ja viige mõõdulint üle rindade kõige täidlasema koha.',
+  rezSmulkiau:'Eri tootjate ja mudelite suurused võivad veidi erineda. Lisaks ei tähenda sobiv suurus veel, et sobib iga selles suuruses rinnahoidja: olulised on ka korvi kuju ja sügavus, tugikaarte laius ning kogu rinnahoidja konstruktsioon.',
+  ctaPrekes:function(d){ return 'Vaata rinnahoidjaid suuruses ' + d; },
+  nerastaDydzio:'Praegu võib selle suuruse valik veebipoes olla piiratud. Vaadake ka naabersuurusi.',
+  seseriniaiPradzia:'Olenevalt mudelist võib sobida ka naabersuurus ehk nn sõsarsuurus. Mõne mudeli puhul tasub proovida ka suurust ',
+  seseriniaiArba:' või ',
+  patikraH2:'Kuidas proovimisel suurust kontrollida',
+  patikraIvadas:'Arvutatud suurus on orientiir, mitte lõplik vastus. Pange rinnahoidja selga ja kontrollige:',
+  patikraPunktai:[
+    'Rinnahoidja alumine pael istub tihedalt, kuid mugavalt, on seljal horisontaalselt ega nihku üles. Kui see nihkub üles, proovige väiksemat ümbermõõtu ja suuremat korvi.',
+    'Rinnad mahuvad täielikult korvidesse ega tule üle serva. Kui tulevad, proovige suuremat korvi. Kui kangas kortsub, proovige väiksemat või teistsuguse kujuga korvi.',
+    'Tugikaared ümbritsevad rinnakude, ei toetu sellele ega suru.',
+    'Õlapaelad ei sooni ega libise õlgadelt. Põhitoe peab andma alumine pael, mitte õlapaelad.'
+  ],
+  patikraCta:'Loe lähemalt suuruse valimisest (inglise keeles)',
+  nepavykoAntraste:'Sisestatud mõõtude põhjal ei saa see kalkulaator ligikaudset suurust piisavalt usaldusväärselt määrata.',
+  nepavykoNuoKur:'See ei tähenda, et teile sobivat rinnahoidjat pole olemas.',
+  nepavykoSmulkiau:'SILUETA rinnahoidjate suurusevalik on väga lai: eri tootjate sortimendis on korve kuni suuruseni P.',
+  nepavykoPatikra:'Mõõtke uuesti: ilma pealisrõivasteta, sirgelt seistes, mõõdulint põrandaga paralleelselt. Kui teil on juba hästi istuv rinnahoidja, võite alustada ka selle suurusest.',
+  nepavykoCta:'Vaata kõiki rinnahoidjaid',
+  isNaujo:'Alusta uuesti',
+  islygaStiprus:'Oluline:',
+  islyga:' kalkulaatori antud suurus on ligikaudne ja aitab valida suuruse, millest proovimist alustada. Eri tootjate, kollektsioonide ja mudelite suurused ning konstruktsioon võivad erineda. Isegi sobiv suurus ei tähenda, et konkreetne mudel teie rindade kujule sobib.',
+  porasteSmulkiau:'Meetod pärineb silueta.lt artiklist „How to choose a bra size“'
 }
 };
 
@@ -519,6 +630,12 @@ function el(zyme, klase, tekstas){
   return e;
 }
 
+function antrinisCta(tekstas, adresas){
+  const a = el('a','antrinis-cta', tekstas);
+  a.href = suZymemis(adresas); a.target = '_blank'; a.rel = 'noopener';
+  return a;
+}
+
 function rodytiRezultata(dydis, juosta, kauselis){
   const sritis = document.getElementById('rezultatas');
   sritis.textContent = '';
@@ -573,14 +690,21 @@ function rodytiRezultata(dydis, juosta, kauselis){
   }
 
   const kv = el('div','bloke');
-  kv.appendChild(el('h2', null, T.kvietimasH2));
-  kv.appendChild(pastraipaSuNuoroda(T.kvietimasP, T.kvietimasFraze, N.kontaktai));
-  const regP = el('p', null, T.registracijaP);
-  regP.style.marginTop = '12px';
-  kv.appendChild(regP);
-  const reg = el('a','antrinis-cta', T.registracijaCta);
-  reg.href = suZymemis(N.registracija); reg.target = '_blank'; reg.rel = 'noopener';
-  kv.appendChild(reg);
+  if (T.patikraPunktai) {
+    kv.appendChild(el('h2', null, T.patikraH2));
+    kv.appendChild(el('p', null, T.patikraIvadas));
+    const ul = el('ul','patikra');
+    T.patikraPunktai.forEach(x => ul.appendChild(el('li', null, x)));
+    kv.appendChild(ul);
+    kv.appendChild(antrinisCta(T.patikraCta, N.straipsnis));
+  } else {
+    kv.appendChild(el('h2', null, T.kvietimasH2));
+    kv.appendChild(pastraipaSuNuoroda(T.kvietimasP, T.kvietimasFraze, N.kontaktai));
+    const regP = el('p', null, T.registracijaP);
+    regP.style.marginTop = '12px';
+    kv.appendChild(regP);
+    kv.appendChild(antrinisCta(T.registracijaCta, N.registracija));
+  }
   sritis.appendChild(kv);
 
   sritis.appendChild(pradetiIsNaujo());
@@ -610,10 +734,13 @@ function rodytiNepavyko(){
   sritis.appendChild(a);
 
   const kv = el('div','bloke');
-  kv.appendChild(pastraipaSuNuoroda(T.nepavykoKvietimas, T.nepavykoFraze, N.kontaktai));
-  const reg = el('a','antrinis-cta', T.registracijaCta);
-  reg.href = suZymemis(N.registracija); reg.target = '_blank'; reg.rel = 'noopener';
-  kv.appendChild(reg);
+  if (T.nepavykoPatikra) {
+    kv.appendChild(el('p', null, T.nepavykoPatikra));
+    kv.appendChild(antrinisCta(T.nepavykoCta, N.kategorija));
+  } else {
+    kv.appendChild(pastraipaSuNuoroda(T.nepavykoKvietimas, T.nepavykoFraze, N.kontaktai));
+    kv.appendChild(antrinisCta(T.registracijaCta, N.registracija));
+  }
   sritis.appendChild(kv);
 
   sritis.appendChild(pradetiIsNaujo());
@@ -669,7 +796,7 @@ function irasytiTekstus(){
   /* kalbų mygtukai */
   const nav = document.getElementById('kalbos');
   nav.textContent = '';
-  for (const kodas of ['lt','en','ru']) {
+  for (const kodas of ['lt','en','ru','lv','ee']) {
     const b = el('button', null, kodas.toUpperCase());
     b.type = 'button';
     b.setAttribute('aria-current', kodas === K ? 'true' : 'false');
